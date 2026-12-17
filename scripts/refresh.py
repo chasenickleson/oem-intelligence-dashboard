@@ -22,8 +22,8 @@ SEARCHES = {
     ],
     "heavy-industries": [
         "mining automation", "metals industry automation", "cement plant automation",
-        "aggregates equipment technology", "critical minerals investment",
-        "autonomous mining", "mining energy efficiency", "metals industry outlook", "data center energy infrastructure"
+        "aggregates equipment technology", "critical minerals investment","water and waste water"
+        "autonomous mining", "mining energy efficiency", "metals industry outlook", "data center energy infrastructure","oil and gas", "power generation", "power distribution", "renewable energy"
     ],
     "manufacturing-assembly": [
         "manufacturing automation", "industrial robotics orders", "machine vision manufacturing",
