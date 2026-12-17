@@ -192,7 +192,7 @@ def update_segment(slug, segment, articles, searches, publishers, raw_count, uni
             "executive_takeaway":model["takeaway"]
         })
         segment["drivers"] = [{"name":"Market demand","score":demand},{"name":"Technology adoption","score":technology},{"name":"Capital confidence","score":capital},{"name":"Workforce availability","score":workforce},{"name":"External risk clarity","score":clamp(65-5*negative,20,80)},{"name":"Strategic resilience","score":clamp(62+4*hits(text,["resilien","regional","secure","lifecycle"]),40,90)}]
-    segment["news"] = articles[:5]
+    segment["news"] = articles[:TARGET_ARTICLES]
     segment["metrics"] = [
         {"label":"Composite sentiment","value":str(segment.get("score",prior)),"note":segment.get("label",sentiment_label(prior))},
         {"label":"Evidence set","value":f"{len(articles)} articles","note":f"{searches} searches · {publishers} publishers"},
