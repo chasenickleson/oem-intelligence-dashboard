@@ -1,26 +1,26 @@
 {
-  "last_refreshed": "2026-12-17T18:47:33.014457Z",
+  "last_refreshed": "2026-12-17T22:37:32.829272Z",
   "segments": {
     "material-handling": {
       "name": "Material Handling",
-      "score": 68,
+      "score": 70,
       "label": "Constructive",
       "accent": "#cd163f",
       "metrics": [
         {
           "label": "Composite sentiment",
-          "value": "68",
+          "value": "70",
           "note": "Constructive"
         },
         {
           "label": "Evidence set",
           "value": "20 articles",
-          "note": "8 searches · 14 publishers"
+          "note": "8 searches · 12 publishers"
         },
         {
           "label": "Headline signal mix",
-          "value": "50% positive",
-          "note": "4 positive · 4 constraint references"
+          "value": "57% positive",
+          "note": "4 positive · 3 constraint references"
         },
         {
           "label": "Technology signal",
@@ -33,16 +33,16 @@
           "note": "December 2026"
         }
       ],
-      "summary": "Warehouse and intralogistics demand is being shaped by fulfillment volumes, labor availability, network redesign and the cost of capital. The current evidence set is constructive at 68, with growth signals outweighing constraints and a disciplined capital posture. Investment remains strongest where modular automation improves throughput, space utilization and service levels without creating excessive integration risk.",
+      "summary": "Warehouse and intralogistics demand is being shaped by fulfillment volumes, labor availability, network redesign and the cost of capital. The current evidence set is constructive at 70, with growth signals outweighing constraints and a disciplined capital posture. Investment remains strongest where modular automation improves throughput, space utilization and service levels without creating excessive integration risk.",
       "brief": [
-        "Material handling customers are balancing renewed automation demand with disciplined project approval. E-commerce, reshoring, production logistics and labor constraints support investment, while interest rates, tariffs and equipment input costs influence timing and scope. The current evidence set is constructive at 68, with growth signals outweighing constraints and a disciplined capital posture.",
+        "Material handling customers are balancing renewed automation demand with disciplined project approval. E-commerce, reshoring, production logistics and labor constraints support investment, while interest rates, tariffs and equipment input costs influence timing and scope. The current evidence set is constructive at 70, with growth signals outweighing constraints and a disciplined capital posture.",
         "The strategic shift is from isolated equipment toward an integrated material-flow operating system. Conveyors, AS/RS, robotics, AMRs, controls and warehouse software must share diagnostics, data and lifecycle accountability.",
         "OEMs and integrators are best positioned when deployment can be phased, operational value can be demonstrated early and a common architecture can scale across sites."
       ],
       "drivers": [
         {
           "name": "Market demand",
-          "score": 50
+          "score": 54
         },
         {
           "name": "Technology adoption",
@@ -50,7 +50,7 @@
         },
         {
           "name": "Capital confidence",
-          "score": 64
+          "score": 70
         },
         {
           "name": "Workforce availability",
@@ -58,7 +58,7 @@
         },
         {
           "name": "External risk clarity",
-          "score": 45
+          "score": 50
         },
         {
           "name": "Strategic resilience",
@@ -85,7 +85,7 @@
           "text": "Tariffs, construction costs or weaker consumer demand defer large systems, while retrofit, software, service and productivity projects remain active."
         }
       ],
-      "economics": "Global material handling economics are influenced by consumer demand, e-commerce volumes, manufacturing reshoring, warehouse construction, interest rates and equipment input costs. North American reindustrialization and foreign direct investment support production logistics; European demand is more sensitive to slower growth and financing; Asian markets benefit from manufacturing scale and automation adoption. Tariffs and steel or aluminum prices can raise system costs, while lower rates can unlock deferred projects. The OEM implication is to emphasize phased capital deployment, space and labor productivity, integration-risk reduction and lifecycle service. Current evidence includes 4 positive-growth references and 4 constraint references across 20 selected articles from 14 publishers; capital confidence calculates to 64.",
+      "economics": "Global material handling economics are influenced by consumer demand, e-commerce volumes, manufacturing reshoring, warehouse construction, interest rates and equipment input costs. North American reindustrialization and foreign direct investment support production logistics; European demand is more sensitive to slower growth and financing; Asian markets benefit from manufacturing scale and automation adoption. Tariffs and steel or aluminum prices can raise system costs, while lower rates can unlock deferred projects. The OEM implication is to emphasize phased capital deployment, space and labor productivity, integration-risk reduction and lifecycle service. Current evidence includes 4 positive-growth references and 3 constraint references across 20 selected articles from 12 publishers; capital confidence calculates to 70.",
       "opportunities": [
         {
           "title": "Mixed-fleet orchestration",
@@ -144,16 +144,16 @@
       ],
       "news": [
         {
+          "title": "The overlooked first step in warehouse automation - How automated box opening can support safer, faster inbound logistics - Robotics Tomorrow",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcTdfbmpodTNRRDh2dkFQS0ZBVUh1WUhKdTZobVFvV1E2V19Da1ZBYTlqU20yWUY4NXlnNk94bS1ITTc0R0cwZUx3cXl4OUxxdFhvYl9waHhvLWVZdkRUODNTUC1FWE5uZFV2LWczLVlpOFYzMlZHc1dqbW5DakZ1c3FLOUhSNlRESDBXUmVfb19WNU9obHlDVnp3WkQwZU9TYnptN3BOTVdpUWtxRlI3a0VSMWhQNjNxU1RmbjByNUY3aXk3c0JxZkVvSF9lQlBvVFllNUx5ZEFuWkt0dWlRbjV1OEJEaVZTWGVmZ0VVUkhidXhBZURvM0tUcDRSbHZzekpNNg?oc=5",
+          "published": "Thu, 17 Dec 2026 19:39:41 GMT",
+          "source": "Robotics Tomorrow"
+        },
+        {
           "title": "Pharmacy chain wins big with AMRs - DC Velocity",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWF8wNFlJclNOczliTFNySXJiVEY0Z0p5cGxFanZ0NnRpV2lXb0pmZndYdExGaVZLWVU1ZHNudXBBd09Lank3QU5Fcm44ZFZuWHR4U0xnNmRSVDcwSTEzNkQxVXBaTlJLOTZaWTdwN1c5YjNLVmVrWUVuRVRveHlFWGQ4OXU?oc=5",
           "published": "Thu, 17 Dec 2026 16:45:29 GMT",
           "source": "DC Velocity"
-        },
-        {
-          "title": "The overlooked first step in warehouse automation - How automated box opening can support safer, faster inbound logistics - Robotics Tomorrow",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWk1tRzVPSnNKR3RQNksxWV83OG9zb3c3ZENMOExmUE9VMHJBaFRWY0R1LThhNFJiSC1FYVVMZHpfM1pyb3ozQ3FINGNMbDk3MlREbUt3VDhzejYtVkZYLUMwTHM4UV9CaWNteTl2bGdNa001dGJaRThhVy1aUmdYa081Z2hwX3NoUVlXUmNIeHR2b3Fzb0doa0lmSXNENkxwOWhkVUZKM2pTVHdzb0k1Snc3d1hCaHJKTmoxbXI2NDRWejRnUEJoenl1Zi1lR29uRXN5c2c2WWlDOUl0N19XOE80enMtaUdMQ2N6Qy1BLXRxWGllZ2NENGlWT2NFWmpJdFY4VW93?oc=5",
-          "published": "Thu, 17 Dec 2026 13:50:52 GMT",
-          "source": "Robotics Tomorrow"
         },
         {
           "title": "Year-Ender 2026: Beyond Box-Moving – How Technology Distribution Is Evolving into Solution Enablement - Bisinfotech",
@@ -172,6 +172,96 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUG1NUjN4QmJRQ1VvWHdEMHNjNGF4SGJldjdJNUtiblpydkR1MDhHVUhWaWhJejdrWE5TUVFZcFZzZTVzT3hjNmh5X2k0Sk1oZG1KdnhwTzJUYkgzZkZLTXN1cTFFQXBwU00wa3NWQ3Q1dmI2TUpLSWdZUzFSRUg3V0xNWlJTSllrNVBTczNna9IBlwFBVV95cUxNY29yWUdFdUFvRWxudG0wQWRlbWdNdXRQZHVzMzhsYk5kbFpOdE1hbVpIaHhSX3N5ZF9rOXN5RlcteVJvMGNsYWR2VHZTaFRPd3VWSk1vLW1RZWVSUmRhNnlHakJ5Ukdxeno5Q0drR1JPczl6WEUyZHk2bXkyQ2tFeU5ZTXdNVVBibzBHNTcxNm53YkdlOHNF?oc=5",
           "published": "Thu, 17 Dec 2026 08:57:01 GMT",
           "source": "Xpert.Digital - Konrad Wolfenstein"
+        },
+        {
+          "title": "Warehouse automation demand offers gearbox opportunities - The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0N6aG5lcWRZZHBob1VhUHpCTXlPSFBCdTRUakJZMC10cUQ5LXo5eW01RnZOVklLZGxwU1ktTXNEMDY3NW43MmZBcUJzZGlhRnVhMWotMm8wUTNOakRUVjhzWEc5RUhkTkNVcGpoMS15ZnYtbFdzQ3QxQkJWQlptVU9JRzUyVTdrU05SeVlnUQ?oc=5",
+          "published": "Wed, 16 Dec 2026 23:56:55 GMT",
+          "source": "The Robot Report"
+        },
+        {
+          "title": "Wize Solutions sees warehouse automation market stabilizing - The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlFUN1lmZ01YdXEzN21SSW95N1JiRmpSa1N1d25RWmpHS09UZ1l4d0poNEloV05Cd0Z2aHJIQ013YW51b0pqSHVSam5WVlJsc1I1UVVaOUxpclRBTTRBUlBEdVhBN1pVOThyTWZyUXFOWjdIZ0w1ZERTeGdNMVJJci1TaW8zMXYyZXp2dXU2TENodDFEVVE?oc=5",
+          "published": "Wed, 16 Dec 2026 17:19:07 GMT",
+          "source": "The Robot Report"
+        },
+        {
+          "title": "Warehouse automation: Closing the gap between ambition and reality - CBRE",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDU1TlZZTWtjcVV0Um1vR2NZelNIeldpeU55cUFNQWxnazg3N2hGRWNfM0tYWTRvd051cE5SLWRiU0drWnBid3JlT3FMVVN3OS1LUGxacVRWTm9uQ3h6d3FOQUJEdEJZS3ViM3RhMVgwVnNlSDUtakJJazJNdlNQenR0NmFKZ0wyN1BCOW5laGR5Y1hRT2dRWUJPSHJFUjNVT0JwTVAwNA?oc=5",
+          "published": "Wed, 16 Dec 2026 13:03:44 GMT",
+          "source": "CBRE"
+        },
+        {
+          "title": "Warehouse automation can reduce physical strain but poses new safety risks - News Channel 3-12",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEVyYXdWYi1uQnduZFU1aXlRTEJqdEhMd0xMbDFRR3MwZGhhbzNxOUp2MlBTZE1WTFN3cnhfc2d0cnBSOE4tQnhfcmIwdTI3bTY4OFc1UC1sRmJSNk92RWxjQ2VRdmFVX3F5V2ttd0ljMWp0NkE4ZTIzRnl4ZE5Da1JyR2hIZW9CM1ZHN3hRZ2hMeC1yY1hXREsycHZyQ2dablBHWDFWSjhOZEtVZVRjSGFUY21MT2RUYlZKb1JOVkhLeDZNd2Vv?oc=5",
+          "published": "Tue, 15 Dec 2026 23:28:56 GMT",
+          "source": "News Channel 3-12"
+        },
+        {
+          "title": "Gartner: geopolitical risks threaten warehouse robotics investments - DC Velocity",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObHhiTkJDZHYycUtxZWRCU3VyU0NHY0I0Smp0ekFLaEpQYklSRlVKcmUzYkxUOTdEV2VwSFRhTWdQcVFKNU1CcjRiaVpBeUw2YlhUekZ0b3UzQnZRZ2hmWTJXSTRhWEpnV0l2NEJDX3I4U1doalVUSmxhekdqVXE4MXF4eDV6Q3hfcVBLaGVSQnU0TW1LN2VXcXZIVEtjUkNzSTBrbjZyV3lYUzZDS21nZjliLTBXWHFabHN1M2NubXdKaDNpejBHMTZB?oc=5",
+          "published": "Tue, 15 Dec 2026 22:36:55 GMT",
+          "source": "DC Velocity"
+        },
+        {
+          "title": "The Warehouse Automation Reality Check: Why Technology Alone Doesn't Deliver Performance - Logistics Viewpoints",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR1M1cHhfMXVaT2w2ai1Ic3IzdEtFa2NiaS12YXpDdEQwOU1aX3hFYmxzWUNnejBmN2UwOE5TaUM0N0RsX25xSU1nV29fekVBQ3czbWFpYXpWVVdoLThhUEJnT0gzYjFjcTRpcU5ZYW8tUEp5dlBldzZhZVJKWDFvQUcxMEdUZEp2alF3Rl96VFVlblIwZDBSN2VZY2FncWVDNGNtQ1RVckF6YkpCUGZmVnR3eFVYS0VjQ0EwRTZGdDF1ZGdmNGRNMTF3?oc=5",
+          "published": "Tue, 15 Dec 2026 19:21:54 GMT",
+          "source": "Logistics Viewpoints"
+        },
+        {
+          "title": "The Iconic to invest A$9 million in Sydney warehouse automation - Robotics & Automation News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0xfTkVBU0hYUWQwTFRIS0R2RnI5d0RuSkI2aFhlcnBYcWswNkNtNFhXSlJXaXVwaUZMTGRCZzZJM0ZWZkVwY1FieHpGNWFNWmJsdEhNdFRvR0JONkdwQnJYUHZUYm53VkhDS29Oamt6WFZfOTJpQmNEdzYtYU9DSk9acHlBbmNjU3J4Tkx0R1ZHWTVnTHlIOHpaODlHeWFjOU1GNkhtQzJpdm81S1lJc09nMHY1MFRscmdR?oc=5",
+          "published": "Tue, 15 Dec 2026 18:16:54 GMT",
+          "source": "Robotics & Automation News"
+        },
+        {
+          "title": "Geopolitical Threat to Warehouse Robotics Investment - Logistics Business",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkhSdkJLaDNvLVpqNXJGT1F4MjFlU0d3QkstQUdCbF9aYndDX2phcXR2RUNZZVBhaU4yR1Z5QlVSZUFGNHNxZ0xOamk4TmoxbWdIVVRfNVhKOS1mQW02elRGc2NMLWNoc0p3UnExaWR4NHNYNlVpYVJzaXhZVFhjZ1FYdnppcUdGMVBXYVI3SFk1Vl9nTm1Gc0lQRzZCTTEybHpjOG1iWTYyb2U1TVo3RkJnNllxYnVydHc?oc=5",
+          "published": "Tue, 15 Dec 2026 17:31:03 GMT",
+          "source": "Logistics Business"
+        },
+        {
+          "title": "WINIT offers modular fulfillment platform to 3PL customers - Design World",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWdaaXJ0djRjWDgxME80SUNzcHl6LTdzckxacVJ2WXRFa2ZjcFkycGJxYXNTVGlENE9GcVc3c2Y0R3RpZVBrU3ZabXhHUzZqVFU2Y1VxU1F1enVlZ0NMOFM2ZU5GN1R3cmFFckNjU3UtSEx1c2hfbkwwY3hvU0M5dFh0cGRmTXRnaXlza0NyYTdad0FyOFVTUw?oc=5",
+          "published": "Mon, 14 Dec 2026 20:26:24 GMT",
+          "source": "Design World"
+        },
+        {
+          "title": "AMC Automation introduces conveyor system for single-piece flow - The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSWxMakRPUzRsd2taTktzbGZfUW9ydXdfMEJlMExJVzNydGZJaFV1VW8xTENzMkVnOUNReVlIUm5tRlFzSzY0Qms2VWpualhQbTkycnFzMTEtamNVUUUzZ2tSdkJ6WlRteTZqN3ZQaTlqdTgyTkdrTlZwM3pnU1MyanNXazQ0c0FqNUxibmV1VDRfcWc1bVE?oc=5",
+          "published": "Mon, 14 Dec 2026 20:09:19 GMT",
+          "source": "The Robot Report"
+        },
+        {
+          "title": "When the Robots Arrive but the Results Don't: Why Warehouse Automation Projects Underperform - Logistics Viewpoints",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdklnTWhvb2FrTlNyeWZYWkxxS19ZR3lQUXBTeElxZlpYczVzY2l2WUxUMmZGb1VZNFBrTElXMzB5Z2VMRTdnTW16NEh3VW1vaWFZeVRzVTVHSVJSTmpNazJaV3kwZjRCRFkxTEh3WThlS2xfNHB2VnkwNTFwLVRVMnlnUTRIcmMzdThVSU1CV1FPRW1jTjhiWDFkVjVuS2JoUEdQMUh6Zm1yU0xuNHVIYmJFMWZKcHRNb2lsVzJ4bWc5ODdjVHBFY1hLY3hTa2s?oc=5",
+          "published": "Mon, 14 Dec 2026 16:59:50 GMT",
+          "source": "Logistics Viewpoints"
+        },
+        {
+          "title": "AutoScheduler.AI receives strategic investment for agentic warehouse automation - The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWQ5bTV0cE1zaFN0d0dUT0xzSlUzY3pYR0NfTEFEV2hOV1psYUF5aEcyLXhqbnVfTEdvUXd3ZjBlX0VrYkhWZEE0cmVsZ2l2d2RJdDBuSEo1dXh6Ymk2X0hveUNCeG1iS1dvRmh2alFFR3NIU3VVOXVTMi1LVjRhWk9KTE5TZ1BMcDA5THVEYWpXWTRzdHJnS3ZkalN2aWducEtmUkVJc29Ydm8?oc=5",
+          "published": "Mon, 14 Dec 2026 16:57:07 GMT",
+          "source": "The Robot Report"
+        },
+        {
+          "title": "The year of the pallet: from uniform loads to mixed-SKU, real-time builds - Design World",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVlvTGlzckVQbnUtWEN2XzJOUzNQM1VaNjgwaWFKdDVBa1NqRmpFUXBmUXlRSHMtRXl6Z1FlZjhZS1N0R0EtYVF5UFV4M2xraUU4REN0N1JMNjRrNTYwb3AteUJVN3R1dXpudXNYMG4tVXJWYnpCc2VvSktxRzdFRDZQdjdWcHNKUUVWRVBBdWUyT0tEYjdnU3VjXzNieXQzazlTLW5pazZfQQ?oc=5",
+          "published": "Sun, 13 Dec 2026 00:30:06 GMT",
+          "source": "Design World"
+        },
+        {
+          "title": "Comau advances industrial AI in battery manufacturing and intralogistics - Robotics & Automation News",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2hoUmliQmdKZTQwc1NCYjAwMG1JSlJrb19WWEctNzdGS05tb09Id0s2ZUVELTVicFFNRE85Y3dHb252SEpyQmEzZkFDRlY1d1RINXhLdTlFWXN5M0JZaGREdWV4S1pVNkEwWUVSbzlsa0tPWHNLZ2NTRWZRYjZ1YVNROU93YThtdUxJWURlUVQ0NndabEtJbnhNSXpwSDhkZGhFNW5sT2R6dk9jQ0k2OHVSVnRnNmZ1ajhEVWRQOHMtR0V3Q0F1aQ?oc=5",
+          "published": "Sat, 12 Dec 2026 13:00:04 GMT",
+          "source": "Robotics & Automation News"
+        },
+        {
+          "title": "Finalists are set for 2027 IFOY automation and forklift competition - DC Velocity",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlZhUTUwakF4ZlNnLUVGSDJYa19FcnRWT2dHc3UxNm4wUjFuS0pUemFkcmczeV8wV3lBUm5Hdk1QbEQwclE1REUxclhNUl9jdGRKMy1iVUluMjNSMDExbmZkTXctX2ppLVRxLTU1bFJ6V2IwQzJxRldxeU15ZGZTbzRZSmNOTE1kOFhiemNNRU94bTRCRk1MaTFSVnFWeGFnNVpNRm9VRHc?oc=5",
+          "published": "Thu, 10 Dec 2026 18:49:11 GMT",
+          "source": "DC Velocity"
         }
       ],
       "automation_note": "Automatically refreshed from public headline metadata using multiple segment-specific searches, deduplication, date filtering and evidence thresholds. Review before external distribution.",
@@ -179,7 +269,7 @@
       "evidence_stats": {
         "selected": 20,
         "searches": 8,
-        "publishers": 14,
+        "publishers": 12,
         "raw_results": 80,
         "unique_results": 79,
         "confidence": "Normal"
@@ -187,13 +277,13 @@
     },
     "process": {
       "name": "Process",
-      "score": 72,
+      "score": 69,
       "label": "Constructive",
       "accent": "#f58025",
       "metrics": [
         {
           "label": "Composite sentiment",
-          "value": "72",
+          "value": "69",
           "note": "Constructive"
         },
         {
@@ -203,8 +293,8 @@
         },
         {
           "label": "Headline signal mix",
-          "value": "80% positive",
-          "note": "4 positive · 1 constraint references"
+          "value": "67% positive",
+          "note": "4 positive · 2 constraint references"
         },
         {
           "label": "Technology signal",
@@ -217,16 +307,16 @@
           "note": "December 2026"
         }
       ],
-      "summary": "Process investment is being shaped by energy and feedstock costs, global overcapacity, regulation and the operational risk of changing live plants. The current evidence set is constructive at 72, with growth signals outweighing constraints and a disciplined capital posture. Spending favors secure, phased modernization that protects safety, quality and production continuity.",
+      "summary": "Process investment is being shaped by energy and feedstock costs, global overcapacity, regulation and the operational risk of changing live plants. The current evidence set is constructive at 69, with growth signals outweighing constraints and a disciplined capital posture. Spending favors secure, phased modernization that protects safety, quality and production continuity.",
       "brief": [
-        "Process industries face uneven global conditions. Chemicals contend with soft demand, overcapacity and regional energy-cost differences, while food, pharmaceuticals, water, LNG and utilities create more resilient pockets of demand. The current evidence set is constructive at 72, with growth signals outweighing constraints and a disciplined capital posture.",
+        "Process industries face uneven global conditions. Chemicals contend with soft demand, overcapacity and regional energy-cost differences, while food, pharmaceuticals, water, LNG and utilities create more resilient pockets of demand. The current evidence set is constructive at 69, with growth signals outweighing constraints and a disciplined capital posture.",
         "Customers are modernizing aging controls and connected assets, but shutdown windows, validation requirements and cyber risk constrain the pace. Industrial AI gains credibility when tied to process context, reliability, quality or energy performance.",
         "OEM differentiation comes from secure migration, standardized skids, useful diagnostics and lifecycle support that reduces startup and production risk."
       ],
       "drivers": [
         {
           "name": "Market demand",
-          "score": 68
+          "score": 60
         },
         {
           "name": "Technology adoption",
@@ -242,7 +332,7 @@
         },
         {
           "name": "External risk clarity",
-          "score": 60
+          "score": 55
         },
         {
           "name": "Strategic resilience",
@@ -269,7 +359,7 @@
           "text": "Commodity overcapacity and trade disruption delay capacity projects, while safety, compliance, cybersecurity and obsolescence work remain difficult to defer."
         }
       ],
-      "economics": "Global process economics diverge sharply by region and end market. Chemicals face overcapacity, soft commodity demand and high European energy costs; North America benefits from advantaged energy and LNG investment; Asia remains central to capacity and trade flows. Pharmaceuticals and food are comparatively defensive, while oil, gas and chemicals remain exposed to feedstock prices, geopolitics and trade barriers. Environmental regulation, water scarcity and grid investment create additional demand. OEMs should lead with secure brownfield migration, energy efficiency, reliability and flexible skid architectures rather than assuming broad capacity growth. Current evidence includes 4 positive-growth references and 1 constraint references across 20 selected articles from 20 publishers; capital confidence calculates to 58.",
+      "economics": "Global process economics diverge sharply by region and end market. Chemicals face overcapacity, soft commodity demand and high European energy costs; North America benefits from advantaged energy and LNG investment; Asia remains central to capacity and trade flows. Pharmaceuticals and food are comparatively defensive, while oil, gas and chemicals remain exposed to feedstock prices, geopolitics and trade barriers. Environmental regulation, water scarcity and grid investment create additional demand. OEMs should lead with secure brownfield migration, energy efficiency, reliability and flexible skid architectures rather than assuming broad capacity growth. Current evidence includes 4 positive-growth references and 2 constraint references across 20 selected articles from 20 publishers; capital confidence calculates to 58.",
       "opportunities": [
         {
           "title": "Secure control migration",
@@ -308,22 +398,40 @@
       ],
       "news": [
         {
+          "title": "Altech's LED tower lights save energy, are more efficient - Electronics360",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWxyUHkxQ2p3U1ZoMUlwQnZPZnRkcm04UUlNWm9xZWoxUXYwbVVjQkNoaUhCMmpENUtUUkRzUEdqZ0x2b2Vjb1JuUlNWWEtGREFTTEVVTlROOVBuTE5vQXQxWFlwN2dSZmFGQ1h4aXNLSU9rcGJMb0w1MnM5QVJ3SlFDVzNXdi1DZWVqTmdwYTNyZXY3RVlzSm55MUpSbGhNeTN2SUtEU2t4MGxo?oc=5",
+          "published": "Thu, 17 Dec 2026 20:20:00 GMT",
+          "source": "Electronics360"
+        },
+        {
+          "title": "US chemical industry to post decline for 2026 - Chemical & Engineering News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWXF1TGNQNkhXbXBwYXQxOUNaek5BM214S0EyOWwycmdvYWw2NlFuckhaMGNpMHA3c3VyZmxNYWNOVXF3STA5bHRQTFVUR0VjVl9mOE93Z0p6eGxrdC14UWJ1N0tmZG9LVFJSOVVHbXBQekFYekwxVEF0c2RkR3dLVjc2enJ0eVotX1R1TS1Jcw?oc=5",
+          "published": "Thu, 17 Dec 2026 19:05:18 GMT",
+          "source": "Chemical & Engineering News"
+        },
+        {
+          "title": "Why Industrial Automation Is Moving Beyond Traditional Fieldbus To Ethernet-APL and SPE - Automation World",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHpIaGkwbjNCYVA3Q1pKZlNzMWE0RVR6UUhpa0pCdEY0M2drblhsUmNSN1VIVTJobnhWMVhqNVY2ckp5RGRjOUlkbHk5dW5ILVNVazktM3ZtSjNfTTNvM3JtTHp3aUtkbkpaSHo0cnVCc2hyTnFPZFY2Zjc2WFYyTmFWbnR3bDBpWUdUaGFUS2hyQ0c4MG54ZmZueEJLMGxTRzJGRHA3Mk9NMkxUeUJwZFdkWUFLWXJJeldyZjE3d0NvTjU2bmFmUmd3aE5iUWgyRU9kWF9acmQ?oc=5",
+          "published": "Thu, 17 Dec 2026 18:48:07 GMT",
+          "source": "Automation World"
+        },
+        {
           "title": "ACC sees modest recovery in 2027, but key plastics markets remain weak - Plastics News",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbDlyRVJKWnAteEk0bDJzUTk2akFNWmFWdEhkOVdDUVRvY2l3MF9wejBOdGJ2T0piWWZGenNoX0xWeER1U3ZIeURzQl9hc09mdkU0MkpBM0FvVkJrUzN6WHZ1ZHpzUnhjRWM1S2V0TDF1MGZhckd2RQ?oc=5",
           "published": "Thu, 17 Dec 2026 17:22:00 GMT",
           "source": "Plastics News"
         },
         {
-          "title": "What Could Honeywell International (HON) Gain From Its Global AI Automation Expansion? - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVUZrTmt2bG04bE5PQkpkWDBDOUtCZTFsbHZoYXpLR0xEamUzTkh4UmFZSVVmZzJSdlRaZldpR0dfVmVudms0SS1DX3dVb1VzT2FoMW5GQnBRaXZmc0JWRmhZQkRIZVZOZ2kyYUxZZXJ0a2RHNDV3X3NaT0laeXVHcW5GakdQLXhOM3FpV1NDTmVWUkxkS2FRT0R2RXVyeWFvRFdkaFBfa3pXOEF2S3R1bGF0QWt6bEF1QkpiQmxxb3dZZlRZaDJWZFhQSy1xNUFfVzdmR2p4dF9sUkJRdHfSAeMBQVVfeXFMT01ZT3hJd3lSYmF0cUUtV3NBTHpMZGI0b1JoOG5hYjlMdnZYT3VxU3lIVDVSRTZ2Nk1NOEx1SkpFWHFuRk1YX1lhNkVUWWNjOVpzekQwbFJBMTlZaURoelVlN0kyMVM1Z0Z1VU8zTFJGeHF3S3MycWhENlE2ck94RlFwVHp4TWhWcHFXMU9ITFpkRm0yTEpDMmFoTHR6ZEFMN3YtREgwZjg5ekNVbmI5WFdxZmZmTlluZkJILTV5bmozMzVUNG1CdGRnOU56M0lWMHlpNHBrVWN1MjA0eFZXLWQxVDg?oc=5",
-          "published": "Thu, 17 Dec 2026 15:11:26 GMT",
-          "source": "Simply Wall St"
-        },
-        {
           "title": "Emerson signs automation and digitalization MoU with Azerbaijan's SOCAR - World Oil",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHdEM0FZLV9JWGE1aFp5RFVjR004Qk9HUURtYlBjWExyOXdQQVZKNEI0b05tWjNleFRfY2VYYUNMQkdRRWlXUV81cHJrRmpuaVNsSEJQeVkzSGp1U3NsNndVbk05eDBIWEhQWVBfa0kwZjBobDAxMFMyTjg4bUZ3akhiREFESUJiemQwQjFBWndHcmtFeUp4SEhXblU2c3Nic1RwU2JJY2s4dWFVMVI0NTlaSQ?oc=5",
           "published": "Thu, 17 Dec 2026 14:41:02 GMT",
           "source": "World Oil"
+        },
+        {
+          "title": "SOCAR and Emerson sign MoU to explore advanced automation opportunities in the energy sector - Hydrocarbon Processing",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS1d0VjV3Z0JIX0hCZXRub1lnR1MxZVBHUEdodDM5ZlhJWm93QzdsVUJBYUlzMGVsZVE1SGg0UzE0Tm9MQ29QeTdLTU5hb3JMY3U5NnI2d3NpTjh3R3llMC1zSm53ZW1TaVFzOFRKLUt1LW43ZnU3eWxCSFZCdF80OXlLVUhzUFA1azA3NjlzeHpwMDRmYnRheWNLZFBZTUpmVUh0QWZuV1BJV3dFODBWQWdFd1hldXJtOExmX2R4dzNFU3RvOFVWRjBQTmJNZmlTVGlPLUpVS3U3Q0pY?oc=5",
+          "published": "Thu, 17 Dec 2026 14:31:49 GMT",
+          "source": "Hydrocarbon Processing"
         },
         {
           "title": "ENCLONY Highlights Double-Sided Laser Printing and Automated Tablet Inspection Technology - The Manila Times",
@@ -336,6 +444,78 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNazYzMzA5bFJHdWwwWkNiRUhEQ3VTMm93U0xqT2RDQ0tpbVFrRVJ3dHNQX3NQTTJBbHRhX3FxSnNlY2hYSWJqTVVoUjh1Nk5GcFY3ck9jVGcwYWRSM2lDTVd6d3FoOFhYdjBZSDhMVl9KVlQ2UFdhSUpJazJFU2ZRaDgwX2xKOW1TSTFlR0xyMllzb3p2ZGRucFJCYjBETEpiNDE2Q2xHTFVqSzFLdFNxRnBWQi02Y1ktT0pVaFhIS0NaaWdfZEE3dW0xZWx0VXRO?oc=5",
           "published": "Thu, 17 Dec 2026 09:27:41 GMT",
           "source": "The Manufacturer"
+        },
+        {
+          "title": "Autech Carrier Wins 264MW in Domestic Data Center Cooling Orders - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZy15azM1Z092U3JxRkNFRE0weGpZOHZDdGlGcUplaW9kMmtadVJheU5neVZKSW5YUVJxVXo0V2VXV09pUlpkcDFVS1Y2M1oxdzRaYmppWDJQRkU1RklaRFNLNmNjWlFJdkdnX09aMXpvd3VpR052TkxLNDNYRUpoVXlETVo3Y1Jq?oc=5",
+          "published": "Thu, 17 Dec 2026 04:59:30 GMT",
+          "source": "조선일보"
+        },
+        {
+          "title": "Beyond the Cycle: Five Priorities for Thailand’s Energy and Chemicals Industry - Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40R1NvaDJEMW01d0RIUzRuUmp1a01jSTdZLUphMmNIV0FvNUVwQTFaaElUaVVfaWhqV3BVSHMtNG5fS2FzN0doU0RFVDdUYTJoc0dQaWNHcGdhTUlMYVB3YTFDM0FicnBybFoyWWpDVQ?oc=5",
+          "published": "Thu, 17 Dec 2026 04:28:00 GMT",
+          "source": "Nation Thailand"
+        },
+        {
+          "title": "MHM Automation builds new facility in Hastings, NZ - FoodProcessing.com.au",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd3Q0UjY5VHpTVWIzWURnMnBBOHNSWU02bjJ5SXZvVjZXMEJYUXBYOXNYZGh1a2k5YWlZZkNfVVVBWWxyQWQ1WjVldTROdjk5VmU4MWlFYUlYTmNqTF90RFo5MDVkcHg2WkdOUHlYRzNIOHc1Q1AwYnFjRWZvV1djaFUzTDRZdWpubEVUeXduMzZDcUgzRVVTeUxGNUJPZ1BfVXozSGhmU0FHX2Y3dTVGSFk3Y2E1U2lxTFN3RTZxWW5abGZiekNLWm1WTUdlVEpseW42V3lpYWhjSmFYREVSUWdfWTA?oc=5",
+          "published": "Thu, 17 Dec 2026 01:41:33 GMT",
+          "source": "FoodProcessing.com.au"
+        },
+        {
+          "title": "See how water is used in a “closed-loop” data center - The Texas Tribune",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakc2UE93b0UzX1UyZWRnWGpJVnlHcGJrUXpWbkU5VmV2amJEME8tYUl4Q2NPd3VsejJTeVlhOE1RcnVWaFoxMlFDb1dYdFFlcWtwRjdBVHdHR2tQRzA4NW5GWkFya3c3T1dUZXlpU2V0bGxtZ0tlcjREWHBQUU1xalY4R1ZBQnFsMWtmQzJWRU9KZw?oc=5",
+          "published": "Wed, 16 Dec 2026 22:15:44 GMT",
+          "source": "The Texas Tribune"
+        },
+        {
+          "title": "December 2026 Year-End Outlook: Resilience Amid Disruption - American Chemistry Council",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQT2xjVi04dGg4WVFWZG9tSDJEQXBpTGFycFhrRFgxNjA5bHZLVXJhYkRBZkVzUlJnRm45TGpNSkpnQTJDRXBLSjZfUmpXQndIZ0FFWTBCYllxWmVDOVdHQnJIY0dpb0dfQTJyRHdYTDY5bVEwSlp4VFV4YXY1Tkgwa3JQM2RFeU9Ta25pM2Nlak1Ed2oxUG5qVXhhY0Y0ZXpMS040TXlUSGFLMnpUVHhQb2R4aHRGdnhNRDVNX2s2ekM2dExFWWt1U1VaN0lyRWFBLWZrbjlGa0R3TDBHcUdENW1PcGd2WWhCNFRNc2lOejN0Smx3RlNOdldB?oc=5",
+          "published": "Wed, 16 Dec 2026 16:02:32 GMT",
+          "source": "American Chemistry Council"
+        },
+        {
+          "title": "Why OT cybersecurity needs its own layers of protection - Putman Media",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZUVsTHk4bUpQQm9hU1lwTXhPNHpGLW1sTms3NlFGYnllQjRpNEwySEstdUJBNDZnUF9WczhrNEl6cThyaEpNNjVEMElnYWtXN09LU1ZEODd3NHJ5NkZUeTRKRXV4bDdYYWN2bENxNGRiaUZCWUx2YWFwUGJOTDQ3NDZ1M2dyMGxnTFhxZGVlbkx6TmNvTTRocGpHNWJLM1QxaFJNTWRzYVM1SDQydm5iMVoya3dRLVV6d05jQjNVMDY1Rl9uUkNEaW1UcXVKeEhRZzFIdXln?oc=5",
+          "published": "Tue, 15 Dec 2026 18:07:46 GMT",
+          "source": "Putman Media"
+        },
+        {
+          "title": "Who Can Provide Business Process Services for IT Operations and Workflow Automation - CEOWORLD magazine",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORzdaMnJvSEtCWkZ5UWtSZkVKWTU5a3piWDkyUmlOR1U0bVJFeFY0QTJVSmlXdEFfQjNVRWlzU3JUd2FUMzVDQ2g3d1ZybFJDRHlWODhXUF9SUGtCYkFDN3AwS25xcDh4X2g0eU5yV1VhNFRMNjRtSENMVGd4QWJQZ3RkdmhFcHFBSHJMYXFVbTRqNnE1UWQyWGc1M2gxRVV2Z1M2LTBsbG5sTFczRldBYWVCNEdIbWM?oc=5",
+          "published": "Tue, 15 Dec 2026 17:31:06 GMT",
+          "source": "CEOWORLD magazine"
+        },
+        {
+          "title": "Intelligent Process Automation Market to Reach USD 55.86 Billion by 2035, Driven by AI Integration and Enterprise Digital Transformation : Industry Research Biz - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUhrdS02S1FMbXp1aV8tWWE3ZmdacVM4NmUtWXZENGNnUTYwV3hWYlNMZE5GV3R4R2xlS1pLTXdaTG5RZEFTVG91aWRTb3BabTZwRi13aHAxQi0wMktBTkVxaklyMkNRTmxxLWNhd2ViQ2JyWk1rM0lycnFtX3EtWFJsWm1JZlJWNGh3QndvNkhfTkoxXzB2Z2RGUEYzU1ZkZ1lZM0N4bklRT00?oc=5",
+          "published": "Tue, 15 Dec 2026 11:45:00 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Magnesium acetate chemical demand to 2035: Growth opportunities for India's specialty chemical industry - ET Chemicals",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOckdmRjVUWHc0Q2xUQ0J3NmxuLUV5aEVJYVFxR1lDSDJpY1BNZVRBQWhLWGFsX0JLRnBOUVdoOXprcks1WEhMVkNIWkRyLUFRLVczYjdkLWE5X3lleGo2SVQ2dnFLdkVMSjlxSnJBVFllOExyX0R4c0tiWWYyNHF6YVpXUDViN2hEV2VNRTFXaXNOVlpKWE1FZFR5bDVobTZnZm9FbjlsZExKNW1CRHk2ak5CNWd5SDN0ZXpjbEtYR2c3TTBaeDE0dVJXNFFCQzRaV0dCX3pjd2FHc0U1TFZRN3JLUWhrTmduRXM4cUhFczlsLVp5N3Y1enNYNGRnbVNHN3BaNWNxcFotQ1N3d0FSUdIBlgJBVV95cUxQVW02cm5nWUtibS02X2g4SEhmYVRwSnpZUmdaRjItX05hdzJabUFJdXoyZnlXR3FNakJyeDZ0YUl3TzhXTXUtMjNmX0lGNW9oM2EzUVI1UlYxOWw2aHFpYV9zTlBFY2dWMTJMZ3NWLTZRQlZWWkJqSDdxdWo3M3R6NWZ4OEprQ0VFOG1FYklyRHdRYlFPZUk1c2ZDU0RFbTEySEJSQWVWU25kaWk4UFRWU01sTXNjaDZCTGZ5eFVIVEtQMk9XV0ZGZW1pZ3JpRzkxM0diUjBFTVpIVmNMR2NuZzVGaWVmalBPWHhoQUZzMk94bjR5NFdjc0JUVnRIdE1ZbXdrT2Z0VFVoeHRwUmwyNDBueU1Odw?oc=5",
+          "published": "Tue, 15 Dec 2026 08:07:34 GMT",
+          "source": "ET Chemicals"
+        },
+        {
+          "title": "7 healthcare workflow automation platforms healthcare CIOs should shortlist for 2027 - CIO",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWmk5bk5EWnNTTkl0UHFBd3k5U1NHZG9PVDFQWVJpYU1rMHh4ZXdmekt4VWpzak5hbjhWSUlWRktBcWNZWnhvMlFaUWpBcE9XcmlDYlpsMV91OFBkVHkyYV9GdUo5MXVfOU9GZXVPNnV1V191RnQ3aDBoWVc3bWlkUkNSdTNGbWxTcUozRU5jLUhaa2Fnd3hhbDg3c0lCTmwzYlNqQndpd2YxUTVGTlVEdzg2RmxtUElFWWFCRkl1VWJsaUJHcmp6Y1EycXJPOEF5M3dR?oc=5",
+          "published": "Mon, 14 Dec 2026 19:34:58 GMT",
+          "source": "CIO"
+        },
+        {
+          "title": "Using Automation to Enhance Pharmaceutical Manufacturing - PharmTech.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1hkUHVQcVQ2SEhScTNzRTlnVUFmdHVfV1hkdnRMSXhjVkREenhldmxEODBZbDdEaUNzVG5NX20zeTE1R3YzOG9DTjB3bmZTV2Znd0JxMlZyNllCQlFIQjBVOEZwS0Jvai1ONXV0SXYzLXBIblNOLTBvY2hpQ2NXeDNwdENQQ3BQUTRfVVRJNGk?oc=5",
+          "published": "Mon, 14 Dec 2026 18:22:38 GMT",
+          "source": "PharmTech.com"
+        },
+        {
+          "title": "CO2-based data centre cooling system raises $320m funding - Cooling Post",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRlNVRGI2Sjg0UWRpOVRUS1Fzc3ZHMld5alVBOHk3dENBeXphYnIwb0NJUGw3UC1wZExUbE5OaUtWNnNKZ25ZMndOSGNuaURhZ3JtQnZNel9kemNiNGsyYm11Z2NSQ0xobzNSWnpHbE9zUjliRDZUS1FMWUxtWDBSeElwMm1DaWcxZHAzVVE3UE1QQm9Md0VZbjlxWUI?oc=5",
+          "published": "Mon, 14 Dec 2026 14:30:52 GMT",
+          "source": "Cooling Post"
         }
       ],
       "automation_note": "Automatically refreshed from public headline metadata using multiple segment-specific searches, deduplication, date filtering and evidence thresholds. Review before external distribution.",
@@ -351,28 +531,28 @@
     },
     "heavy-industries": {
       "name": "Heavy Industries",
-      "score": 66,
-      "label": "Constructive",
+      "score": 63,
+      "label": "Selectively constructive",
       "accent": "#775da6",
       "metrics": [
         {
           "label": "Composite sentiment",
-          "value": "66",
-          "note": "Constructive"
+          "value": "63",
+          "note": "Selectively constructive"
         },
         {
           "label": "Evidence set",
           "value": "20 articles",
-          "note": "13 searches · 18 publishers"
+          "note": "14 searches · 19 publishers"
         },
         {
           "label": "Headline signal mix",
-          "value": "100% positive",
-          "note": "4 positive · 0 constraint references"
+          "value": "67% positive",
+          "note": "4 positive · 2 constraint references"
         },
         {
           "label": "Technology signal",
-          "value": "42",
+          "value": "47",
           "note": "Rules-based evidence score"
         },
         {
@@ -381,24 +561,24 @@
           "note": "December 2026"
         }
       ],
-      "summary": "Heavy-industry demand is tied to commodity prices, infrastructure, critical-mineral policy, Chinese demand and energy costs. The current evidence set is constructive at 66, with growth signals outweighing constraints and a disciplined capital posture. Long-term supply-security needs support investment, but commodity volatility and long project cycles favor reliability and brownfield work.",
+      "summary": "Heavy-industry demand is tied to commodity prices, infrastructure, critical-mineral policy, Chinese demand and energy costs. The current evidence set is selectively constructive at 63, with growth signals outweighing constraints and a selective capital posture. Long-term supply-security needs support investment, but commodity volatility and long project cycles favor reliability and brownfield work.",
       "brief": [
-        "Mining, metals, cement and bulk-processing markets are supported by infrastructure, electrification and regional supply-security priorities, but opportunity remains uneven by commodity and geography. The current evidence set is constructive at 66, with growth signals outweighing constraints and a disciplined capital posture.",
+        "Mining, metals, cement and bulk-processing markets are supported by infrastructure, electrification and regional supply-security priorities, but opportunity remains uneven by commodity and geography. The current evidence set is selectively constructive at 63, with growth signals outweighing constraints and a selective capital posture.",
         "Higher energy costs, declining ore grades, permitting requirements and capital intensity increase the value of automation that improves recovery, throughput, safety and maintenance effectiveness.",
         "Brownfield debottlenecking, autonomous operations and outage-based modernization generally offer more resilient conversion than broad greenfield capacity."
       ],
       "drivers": [
         {
           "name": "Market demand",
-          "score": 80
+          "score": 60
         },
         {
           "name": "Technology adoption",
-          "score": 42
+          "score": 47
         },
         {
           "name": "Capital confidence",
-          "score": 70
+          "score": 82
         },
         {
           "name": "Workforce availability",
@@ -406,11 +586,11 @@
         },
         {
           "name": "External risk clarity",
-          "score": 65
+          "score": 55
         },
         {
           "name": "Strategic resilience",
-          "score": 62
+          "score": 66
         }
       ],
       "leaders": [
@@ -433,7 +613,7 @@
           "text": "Chinese weakness, oversupply or financing pressure delays greenfield projects, while critical-asset and maintenance programs continue."
         }
       ],
-      "economics": "Global heavy-industry economics are driven by commodity prices, Chinese construction and manufacturing demand, infrastructure spending, energy costs, exchange rates and critical-mineral policy. Copper and selected critical minerals benefit from electrification and supply-security investment, while lithium, nickel, iron ore and other markets may face oversupply. Inflation, lower ore grades and energy intensity raise cost per ton. Permitting and geopolitical regionalization lengthen project cycles but also support domestic capacity. OEMs should quantify uptime, recovery, energy per ton and outage execution rather than relying on a generic growth narrative. Current evidence includes 4 positive-growth references and 0 constraint references across 20 selected articles from 18 publishers; capital confidence calculates to 70.",
+      "economics": "Global heavy-industry economics are driven by commodity prices, Chinese construction and manufacturing demand, infrastructure spending, energy costs, exchange rates and critical-mineral policy. Copper and selected critical minerals benefit from electrification and supply-security investment, while lithium, nickel, iron ore and other markets may face oversupply. Inflation, lower ore grades and energy intensity raise cost per ton. Permitting and geopolitical regionalization lengthen project cycles but also support domestic capacity. OEMs should quantify uptime, recovery, energy per ton and outage execution rather than relying on a generic growth narrative. Current evidence includes 4 positive-growth references and 2 constraint references across 20 selected articles from 19 publishers; capital confidence calculates to 82.",
       "opportunities": [
         {
           "title": "Autonomous and remote operations",
@@ -472,27 +652,57 @@
       ],
       "news": [
         {
-          "title": "Ecopetrol shifts focus back to oil and gas in 2027-30 investment plan (EC:NYSE) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRHJaQnpEc2FGSUxtNjRjZjdBSEgzUjdVZXZWQWdGeUVOX1NXQldJUUtBZ3Q1THZPV242RHI2UVdJY2FzNUEtWlRFNjZTeElRQ3dOMG5NS0M3UWFBVko1OHJHUHotOG03SGxiYlJGYlpqSm9KX2xIUzZiMGdSZ3B1SkpTd2ljVTFUZFh0d193ekNPWWlqM0NTalNUNjE5dHNZa3BnZkJsNTFINVk?oc=5",
-          "published": "Thu, 17 Dec 2026 18:28:06 GMT",
-          "source": "Seeking Alpha"
+          "title": "Louisiana company secures offshore oil, gas platform retirement contract - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0VuRHl3enYtU250NXFQN0REcFdTLUhQMGI4MDNlYlpObjE1NGJoX0pvcUJxRmRBOEEzbE5Nek15SllUS2FMYko0MEQ5Z05uckZBcmVJWUFFYUd3c0lkNWF0RU9UMTJ3SFVPY0tsSi1uZ1o3eFNwNUF1RjNiYmVzUU42YzRKNGNWV2d2UVU3RlJJZmZueUFJ?oc=5",
+          "published": "Thu, 17 Dec 2026 21:43:15 GMT",
+          "source": "Yahoo"
         },
         {
-          "title": "Renewable energy in 2027: report reveals the key industry trends - Power Technology",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGhaTE1jcVFWRjMyOWVyRmhneTB3R0I4VThNaG01a3dISkxpZXo1UmxLZVA4aU9ERE44VWZxSXZ5cTlFUEx0UHNWeEs3YzdpdWpZRXMzMl90T1FfYUR1QTJ5V2lfeEhaWGM0WXljbTdfWkhrNVJld3R3WUNCak1FWjlyaURMTVViaUZFYWhmWXg2S3J2N2J3YmxhTlZBWGg5a3FNdUt2Vng0R2c?oc=5",
-          "published": "Thu, 17 Dec 2026 18:22:15 GMT",
-          "source": "Power Technology"
+          "title": "Shale Drillers See Lifeline for US Natural Gas in Texas Data Centers - Hart Energy",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNXQ0QURTYWNtVlpKb2tQRktOc0VYRGwxVmV2dXZFS0pYTkJnbE5WbHcwajFPZ2pRMUtkWHlKZVhuUmJib2dmQ3BWZzBfSTllSXp5Rm0yVzgzOU9GSVE5ck96Rm5OTms4M2NSSFB2cm9lRnBWVmhDNXJpVHRTSm5zYWRIM0lsV2xKQnMyQ3NIVndmT2J1dTM1NnZUd1lEOTk3T3ZXbm1Lc050Zw?oc=5",
+          "published": "Thu, 17 Dec 2026 20:43:33 GMT",
+          "source": "Hart Energy"
         },
         {
-          "title": "3 Canadian Oil And Gas Stocks If Export Growth Reshapes The Market - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2VJZ0ZPdTdUNDBRVjRkNEdLckRlbHdHU1UwalVPVUZ5QnBLN3pwc1RDRkJ5cGJpUDBwdmd4b29VR2NRc0xfZlJVMGNNeHhoZGo4MWd3T0pld05lQlk3SUlPVlhGLXQ2d2M2ZE9rUGdIcDRIWWotNEk2Y3Q0TkV0Y0JUdlU0Wk1ZQlE?oc=5",
-          "published": "Thu, 17 Dec 2026 18:09:54 GMT",
+          "title": "Global Data Center Expansion Accelerates as AI Demand Reshapes Energy Infrastructure in 2027 - Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNDYwQWJZZ0hCRzk5LTYzdE1rbVB2LVhjRDRwbW9hNk5TZDRqUzlxbjFaVlhuUjhxQ01kZjVncTFzYlFGZzBLUzRKR20xX3IzalJCNW1PYkFZN2tkUmYwREIta1VtLS1VWjJXZDhORHV6R2xCTWJGSmtFSmlMOGdsdHlqbkJkUmlocVM4bDhSbXYwSllVYUtPaXRZbG1yMHhpMTRsNXRxRGMwZzRqcTlGRjNzVWk3ZjhWZXFWVFpYeC0wY2prWmRLVVZxM05vU1Q4ZkVmWjg3MGVtNHVnZUZKYnNMbw?oc=5",
+          "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+          "source": "Newswire"
+        },
+        {
+          "title": "Millions of US residents face exposure risk to air pollutants from detected oil and gas methane super-emitter events - Phys.org",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObU9oTm1wa3ZMWjlwUktLQmhLNVhEbDhhYlRyNGJHN1BNRnZncnZXY3RrRm5lYlV5RGtqMHVqaFJwTU5GQlRSaElWMlZ4N3JGSjRad3p5aDFrRW9GOU9YekxIMm1LRk42cnhydXlCbm9TWDZqWjNSbHhhNlowaW1VUHpKTQ?oc=5",
+          "published": "Thu, 17 Dec 2026 20:20:03 GMT",
+          "source": "Phys.org"
+        },
+        {
+          "title": "Russia's Refineries Run at Half Capacity as Fuel Shortages Deepen - Crude Oil Prices Today | OilPrice.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOF9HQWQ2d1VwX29JRmE5YnZfV0QwZ1k2OU9SSlVVRU4tdk5JNmJVSVZQUDQwWDJha1FZTmFRX0ZXTzNmeFNra1dDMTBjZ0hza2VxQ0xCQlpXd1V0Wm8yRWhuLTBMY1piM3NpVjdvdlFDR2xZejJsU0F3NVk0d0xvR2tkNE45d21mZXNWVUFoS0c1OVRwbEthdGlvaGZKRWplTUFlLVF1YzR3Uy1vaDJtMktEeDlSUWR6R29DVNIBwgFBVV95cUxNWnlEeGZjTFlRTkJhbDVTbWs2WHg0b3pmZ3hoLThSOVlqNTJQcE1fN0RwTm1oWVUxM1pqajVSRUo1Y2EzZGhVZ1Z1RDZUU0pPMmZtdHQwYUt6eUUwWEdTVTFrc25SVFN3cVdiRGtPcEIwcVMzU1l4bVRvUTlWQk5QVU5RajZJWmNHMWRtNEJvUW1RLXpuaFA3WHdub01UN1VZWGQwaDZUZ0l1T1RKWVBhWFVpTURaTS1IX0tVRExZNm5GUQ?oc=5",
+          "published": "Thu, 17 Dec 2026 20:00:00 GMT",
+          "source": "Crude Oil Prices Today | OilPrice.com"
+        },
+        {
+          "title": "How US Capital Is Reshaping Critical Minerals Investment - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS21lZklHeUpCUWFKMHVtc3drYjJZTFJZcnp5YnM4TUNIQ0dYeFJURTFHaUpFa3hoMWRUS1lNVFVsOTdIZUZ5TjA2UHJSR08tRnBIQnEta2EwNFpOeVdvSE5ETnNLeTRSeG5GLVhRakdwM0JoRWkyeUEyTVQ5T3FmNlRubnk4b1hXTGJHZklpaVR0SjdDeDhfd1JGNjVDR2wxZFRualNrVEkzTDZGbW9fMmtPVFgtT0RTUHBscWRrUGpZSXJoT2RNT1Q3ZHNWcEJhMS1Z?oc=5",
+          "published": "Thu, 17 Dec 2026 19:00:42 GMT",
+          "source": "Legal 500"
+        },
+        {
+          "title": "MVRDV completes solar-covered ‘sun rock’ shaped by the path of the sun in taiwan - Designboom",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS21EVVAxM28yRm1SQ2VFbk5nQ3p1N2J5TmF1dldjblpyTWdKbUt3UWEyTGlndWtsTzlvcUpSQTNWZkNnZUx6Y1BGcEF4dzk5NHF4QVlzcnpPY2xpNURaRHZMWFNLVU9qOFZ3Nmtsc2Y4NTZQLVgzS1RvXzBFR3VQY2MzLU5fM2V4cTBKXy1XTUszTWNibERJWDR1TQ?oc=5",
+          "published": "Thu, 17 Dec 2026 17:47:39 GMT",
+          "source": "Designboom"
+        },
+        {
+          "title": "The Water and Wastewater Equipment, Treatment and Transport (WWETT) Show Highlights the Critical Role of Education and Workshops in Advancing the Water and Wastewater Sector - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmpNV1FIUVdSTUdWNjBwcG1NYjd3SXZ4U2RCQ1A2d1d4ajN1MVVDeERGcjdqOC1YdFBlS1hYcm92dUtKS3NyRUFYRTR4UG1ZUEZEbHVLNVVMTHRFS2U4VHdUZEwtMkFGMXBmeTZRZlJJMkxLZzdzTXFMRHRwX3M4T18zbTd2eVhsS2ZSUjBKS2c3LS12VzhZMUliNFNUb2pqWXdRdmJTQ2NJQTR2eGRjTA?oc=5",
+          "published": "Thu, 17 Dec 2026 17:39:00 GMT",
           "source": "Yahoo Finance"
         },
         {
           "title": "Georgia Power receives grant for microgrid project on Atlanta outskirts - Solar Builder",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2VFQm04NXVGRV80eUNaRDFSbFI5alo3VjI3OHFzd1hYV1lNc3dkNEVkTVVmN3NSLWJNU0pDR0tqTEptVUk1clFEZkI1TFQ2cW81ajZ4WHFvS3J4MHV1OFRQNTJLMlJQc0l4d01QZkxKdWFKTkFoOHd1SkVmbFRpQ24zekVIYkczdnhQcGFKVmQ1bTlRb1pSSi00Y3o3dXBGU0x3dzRGcmZWSGwxNEFn?oc=5",
-          "published": "Thu, 17 Dec 2026 17:15:00 GMT",
+          "published": "Thu, 17 Dec 2026 17:17:45 GMT",
           "source": "Solar Builder"
         },
         {
@@ -500,28 +710,88 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLXphd1hxMmVMTUdHY2I4VFl4Umk0RFdLMXhya1VCcXh0Tkh4WHoxOENaWGd6Zk9tV29ZdU5DeEN0WVlmVEdhaGk3VEZUWXVvM3lBalFIcmdvbGtkMlUxSms4VmtfUUVwSVhaYUtkNzB0bEk5WUFVVFVja0VVdk9wOEZmOU1jZXB6ZzlvbHZxNktxSVRJUUtMVXlrTkdWNUcwVk1IVTM4bnZWbm5nWFpaeTd0Mk11NkFMVkRnbzJXUGM?oc=5",
           "published": "Thu, 17 Dec 2026 17:01:11 GMT",
           "source": "IndexBox"
+        },
+        {
+          "title": "Companies announce power supplies for direct connection to RiLineX - Electropages",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3E4LXhHdFI1WXdNOVNQeDJNWG94aTlleHVHMjZnZW0zWURVQWg4ZDNiRFJLc3RDNWV5Nzh5RkZQT1JmMjVkU1k4NGNFT0lfTHpreUZwU2dUeUlfUGdZdVRqX1IxNm9kN2Vsb19jWU9CTDRKOWN5bm1RWE5VQmpFR3lwTzgzNHE4LTZRX0JublhaWU5XeDRZd2p0YlU?oc=5",
+          "published": "Thu, 17 Dec 2026 16:49:31 GMT",
+          "source": "Electropages"
+        },
+        {
+          "title": "Park Authority begins major solar power expansion with three rec center projects - FFXnow",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaEtLR3ZoWUJlVDVDUXFYYjRFcEh3Q20tcnAxQTI4UlNJcU9xXzBORjUtMC0yLW1sVTZEbHI1M29zZ0c3aVJmZXpwZENQcGhybERuTkgyT0lKZzhaRlFxQnA3Wk5xUXdNQzJSdkZZdmY1a2VDTUZYbjFUSWRyVjNzNlIyaXhCa2VfUlZ4SUdQcnVVdmZCYl93eGpNUmdHTHgyRS1nZTBCa0F1UmRwM1k4M1ZDYkx2UQ?oc=5",
+          "published": "Thu, 17 Dec 2026 16:45:55 GMT",
+          "source": "FFXnow"
+        },
+        {
+          "title": "Mexico Advances 48% on MX$72.47 Billion Power Distribution Plan - Mexico Business News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUxGS19lM2Vka1lPOHR6VDlOeDFiM3I3SHB4STFmODBXMnUzR0daRXlsdThBZUkza25reG9pbnpWUEtDWDJFNkxwZWMybDVIaERtTFlxSWxEVmJROFZienV2Y1hpNkZ4WmxHdHRKRkx6ajRrd2MydjdhcVg5aGdOaU9XaWh0cVBYbWswQlpJU2NlRGhaY2d3YjJaT0pldw?oc=5",
+          "published": "Thu, 17 Dec 2026 15:24:46 GMT",
+          "source": "Mexico Business News"
+        },
+        {
+          "title": "South Korea wants to ditch coal. It won’t be easy. - Grist",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbHhQUFY5RWt6dWM1V1FFSFFKV3hzZW14ajY1dUNDWW9pZTJZSWM0RDgzaGNBd3k4NGlScnRORzE1ekhGZjJDRTdfUTE3a3VWZ0VTTk1HNFFkOEZ1SWZ3UDMyb2g0ZWstRWdCVUNKU29kejk3dWE3UDI4d2FPM0FtTkhn?oc=5",
+          "published": "Thu, 17 Dec 2026 14:53:46 GMT",
+          "source": "Grist"
+        },
+        {
+          "title": "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHFDSDZ6QjVMVTZvTmluTDlxSnhUNWttVFhab0FBb0xYUWNMUEZmMkwtZUFMMVRmako2VHYzSTZrcEJYVXRFQ3Q5Vk83dFpJb3RrU0pXLXBzR1BQQURjZDVjd21vMjd1M2dXYzlqdDRMNS1KY1lfU0ZOeVg5Zm1qQ3djZXJNdXBicEZBT2ZZcjQzaWF4bnQ4cFllTm9heWEyel9XQ3ZmbldVYkhNcC1ORE5sek9FRDU2dWFtcEZlbE9maFdOcGNEVVpXa3JzUQ?oc=5",
+          "published": "Thu, 17 Dec 2026 13:56:00 GMT",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Japan solar use drops due to record wasted output, bucking global surge - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHZVUDJ0VmJVelhmMmNySWt3RkRCMEZkRll1MG9VTmVlWndZTGd1VWxvWWZtckZEdElDRlZ4OWVFcG9nTzEtT2lnTW0ycENvTHhfUkwwbERJNHNnQmliY19YWDNHUFNjVjl2YkFFdXNPVTVZRVhGZ09lMElGQjRIT1pUR19qMGxjUHYzYlVtcmZhWEJGV2ExZ1JoRnA4WkQzYTBQQ2ZPTHRjRFpOdzZFbEFTRUZnZGliTTU4?oc=5",
+          "published": "Thu, 17 Dec 2026 12:17:37 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "5 Generator Brands Owned By Caterpillar - SlashGear",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02dWRPWjMyMDNoaTJOOGhMSVYxc2MwT251OUxEYks2a1EyLUpmT2lKX1FCcUxEX3lsWkNEMVVPQlRIN2xaTUlEME9zcW5GeERmOXBrMzJIeUJhMTI2M0stN1cwLXQyTjR3SjY0YTZ6SHR2ZGFpdHdRRC16bFA?oc=5",
+          "published": "Thu, 17 Dec 2026 12:15:00 GMT",
+          "source": "SlashGear"
+        },
+        {
+          "title": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
+          "published": "Thu, 17 Dec 2026 12:05:49 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Power generation is driving up water use for data centers - The Texas Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmhnbDJ6ZTRPaXJ0eFlaZWxLZVpqZXJsZ0N3VFJaTmlveUFrdmtpN0dIN3lHMTMtRm15emdpNUlaQ2NIb3ZVWWpCeFM3dndPWmROZVZ6OHdCVnRiT25VM2MzQzk2c191UjBhZUZzMzRPUjRzamVYUXZLbFlBbUZzVE5PZWpoMWdyVC1nbkhsY1pTZllsX1pIOVVqSW90d2dIOTUzOGtR?oc=5",
+          "published": "Thu, 17 Dec 2026 11:14:52 GMT",
+          "source": "The Texas Tribune"
+        },
+        {
+          "title": "What Happens After You Flush? Inside the Hidden Second Life of Bay Area Wastewater - KQED",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWhUSDZLSEFnTUhBeHFxQW91R19JTU1KUEhlS29CTmRqVzJyMGlQcTFnZFZmMm5kWjItREVYa1M1aWFZMHdnWmpobjE1RTVVWWV0WmN2WGsxS19VYWdsRm4yY1o0VTVVSVFpTk9MUHdRZUlPRThUdmlzREJqRmlCMVp2Zlltbmg3dGpDNkZvR254VV9RajRTU0FtTGxnZ3cxZkprTnphd2RhbHJoU001SVNHemJhNkE?oc=5",
+          "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+          "source": "KQED"
         }
       ],
       "automation_note": "Automatically refreshed from public headline metadata using multiple segment-specific searches, deduplication, date filtering and evidence thresholds. Review before external distribution.",
       "executive_takeaway": "Prioritize reliability, safety and production economics. Position automation around reduced downtime, energy per ton, autonomous operations and staged modernization completed within planned outages.",
       "evidence_stats": {
         "selected": 20,
-        "searches": 13,
-        "publishers": 18,
-        "raw_results": 120,
-        "unique_results": 120,
+        "searches": 14,
+        "publishers": 19,
+        "raw_results": 140,
+        "unique_results": 138,
         "confidence": "Normal"
       }
     },
     "manufacturing-assembly": {
       "name": "Manufacturing & Assembly",
-      "score": 76,
+      "score": 81,
       "label": "Positive",
       "accent": "#2a79c4",
       "metrics": [
         {
           "label": "Composite sentiment",
-          "value": "76",
+          "value": "81",
           "note": "Positive"
         },
         {
@@ -532,7 +802,7 @@
         {
           "label": "Headline signal mix",
           "value": "100% positive",
-          "note": "3 positive · 0 constraint references"
+          "note": "2 positive · 0 constraint references"
         },
         {
           "label": "Technology signal",
@@ -545,9 +815,9 @@
           "note": "December 2026"
         }
       ],
-      "summary": "Discrete manufacturing is being shaped by industrial production, machinery orders, automotive and aerospace cycles, reshoring and labor availability. The current evidence set is positive at 76, with growth signals outweighing constraints and a disciplined capital posture. Flexible robotics, vision and digital engineering remain attractive where they improve quality and product-mix agility.",
+      "summary": "Discrete manufacturing is being shaped by industrial production, machinery orders, automotive and aerospace cycles, reshoring and labor availability. The current evidence set is positive at 81, with growth signals outweighing constraints and a accelerating capital posture. Flexible robotics, vision and digital engineering remain attractive where they improve quality and product-mix agility.",
       "brief": [
-        "Manufacturing and assembly investment benefits from reindustrialization, aerospace demand, electronics and selected automotive programs, but end-market cycles and tariffs create uneven conditions. The current evidence set is positive at 76, with growth signals outweighing constraints and a disciplined capital posture.",
+        "Manufacturing and assembly investment benefits from reindustrialization, aerospace demand, electronics and selected automotive programs, but end-market cycles and tariffs create uneven conditions. The current evidence set is positive at 81, with growth signals outweighing constraints and a accelerating capital posture.",
         "Customers increasingly favor reusable cells and machine architectures that support multiple products, faster launches and future expansion. Robotics, vision, motion, safety and production data are converging.",
         "The strongest business cases connect automation to quality, utilization, engineering reuse, labor capacity and commissioning speed."
       ],
@@ -562,7 +832,7 @@
         },
         {
           "name": "Capital confidence",
-          "score": 70
+          "score": 82
         },
         {
           "name": "Workforce availability",
@@ -597,7 +867,7 @@
           "text": "Automotive or machinery weakness slows capacity projects, while quality automation, engineering reuse and targeted labor-saving work persist."
         }
       ],
-      "economics": "Global discrete-manufacturing economics depend on industrial production, machinery orders, automotive and aerospace build rates, electronics cycles, trade policy and foreign direct investment. North American reshoring and defense or aerospace demand support new capacity; European manufacturers face energy and competitiveness pressure; Asian supply chains remain central to electronics and machinery. Tariffs can encourage localization but also raise component and equipment costs. Higher wages and scarce controls or maintenance skills support automation. OEMs should emphasize flexible capacity, engineering reuse, quality and faster launch rather than fixed high-volume assumptions. Current evidence includes 3 positive-growth references and 0 constraint references across 20 selected articles from 20 publishers; capital confidence calculates to 70.",
+      "economics": "Global discrete-manufacturing economics depend on industrial production, machinery orders, automotive and aerospace build rates, electronics cycles, trade policy and foreign direct investment. North American reshoring and defense or aerospace demand support new capacity; European manufacturers face energy and competitiveness pressure; Asian supply chains remain central to electronics and machinery. Tariffs can encourage localization but also raise component and equipment costs. Higher wages and scarce controls or maintenance skills support automation. OEMs should emphasize flexible capacity, engineering reuse, quality and faster launch rather than fixed high-volume assumptions. Current evidence includes 2 positive-growth references and 0 constraint references across 20 selected articles from 20 publishers; capital confidence calculates to 82.",
       "opportunities": [
         {
           "title": "Flexible robotic cells",
@@ -636,10 +906,16 @@
       ],
       "news": [
         {
-          "title": "CynLr and Tech Mahindra partner on adaptive factory automation - Robotics & Automation News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEYxUmdTUG5OVEs2cmdvUHhpbXMwU0FJZzY3bTdFMV9xOS1JTTN4aWhhZkRBS2FWN1NlVEMtcjRNWmtxdUxlOUxZOWtUZzZWV01ZMS1zQXd0UWtoYUhCbXRqN2FMWmp6ZG53OHhjVmp6Y1E3T2tkTzRwOU1FNHVQZnIwTzUyZlVTNmYyWXZSdnliaE9uVnVqS2Y5Mld6Sl9HSnhpNUhYdw?oc=5",
-          "published": "Thu, 17 Dec 2026 18:17:32 GMT",
-          "source": "Robotics & Automation News"
+          "title": "Mexico Auto Parts Industry Loses 93,000 Jobs Since 2023 - Mexico Business News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmhVQkUzRGZvNTBsckVpRUFqVnBhdVBKcG8zNzhxdDB4Mi1STE9BX1htcGdFTXZ5dlFFOXl6cFItOHNWNWl1ekNGdHlOdWttWGFXUS1VLVZuRjBNeTVLWEFVZklxR0R3RzBvelFRX1BNa0pyTjd4VkhZTXlVM1R2aGVwT2g1TkpJQldPM2RNQ0hySURWZjJr?oc=5",
+          "published": "Thu, 17 Dec 2026 19:54:05 GMT",
+          "source": "Mexico Business News"
+        },
+        {
+          "title": "Why Industrial Automation Is Moving Beyond Traditional Fieldbus To Ethernet-APL and SPE - Automation World",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHpIaGkwbjNCYVA3Q1pKZlNzMWE0RVR6UUhpa0pCdEY0M2drblhsUmNSN1VIVTJobnhWMVhqNVY2ckp5RGRjOUlkbHk5dW5ILVNVazktM3ZtSjNfTTNvM3JtTHp3aUtkbkpaSHo0cnVCc2hyTnFPZFY2Zjc2WFYyTmFWbnR3bDBpWUdUaGFUS2hyQ0c4MG54ZmZueEJLMGxTRzJGRHA3Mk9NMkxUeUJwZFdkWUFLWXJJeldyZjE3d0NvTjU2bmFmUmd3aE5iUWgyRU9kWF9acmQ?oc=5",
+          "published": "Thu, 17 Dec 2026 18:48:07 GMT",
+          "source": "Automation World"
         },
         {
           "title": "From Prototype to Production: RapidDirect Integrates Electronics and Mechanical Manufacturing for Reliable Batch Output - Toronto Star",
@@ -648,15 +924,9 @@
           "source": "Toronto Star"
         },
         {
-          "title": "Volkswagen Lambda 51° Chips and Semiconductor Supply - Procurement Magazine",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWdpRlNkM213Z3N2MnZfZEdNUk55LWNfNXQyNnZ0eGtXbUpYUjFTZjlSc0FjcW0tMTEtcjB6Yl9QOTdTSG9KR0sxXzJaR0FGelc1cTd3T3lKeWsxbmhucXhqb0JqQTExWHRpREctT09ucnJXYk8zY1lkVHNrU3pIYzdHNzR2d25UNlpldWVmV0g3aW5KTi1NbDVrRlB5R0wtdmt6eVU1QmF0UnRyczNmQ3Fn?oc=5",
-          "published": "Thu, 17 Dec 2026 15:31:21 GMT",
-          "source": "Procurement Magazine"
-        },
-        {
           "title": "Pemamek and Mavericks Manufacturing Partners form automation partnership - Cutting Tool Engineering",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2hfS0RhclZXOW41bURfQVhQQ0ZEV3o1LW5GNjhqemYwSlMteEY2c0NqemY4dk5yOGVXQkRERVg4czdQdEpuVUR1ODlRdFpRT2FyTW44a2QyMGp6dkNfM3loR2E5WDZvVGstVno1SXpaeU5ENnVJSHBzZEhMQks2SmJ2QUU1LUk2TmpnVGdxUng4S1BjY3VhaGlnbWlVQQ?oc=5",
-          "published": "Thu, 17 Dec 2026 15:20:13 GMT",
+          "published": "Thu, 17 Dec 2026 15:24:22 GMT",
           "source": "Cutting Tool Engineering"
         },
         {
@@ -664,6 +934,96 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEFuR3g3OEJSU1FKRzltZXBfNWRjUzFjeEJUcEFXdVE2bHJoa3JTaVgwQlplZ3ktR1B3UVViVDdHNFNETzM0RHZ0NGFNbWZhZjJBdXpGRldEa3ZVcExLVXQzbE1TMm1sbDk2a1hFQXhjcTY3NlBJREd6VjhYeEtlVlZfNTZaZndQR1hqVEZQcnNtS0g3aHVRc1U4dVVRdEFyR3k0?oc=5",
           "published": "Thu, 17 Dec 2026 15:02:06 GMT",
           "source": "Industrial Equipment News"
+        },
+        {
+          "title": "AI robotics for manufacturing draws record capital - PEI Private Equity",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTRzb1RMMnV3MllpUjV1Qks3ZThoaHRoSm1QcTNsb2JGcmJFb2swbzdKenF1OWtPVTBkeExWR3FyMnVKZDlKRk5ZdXUtT19ZVzZZSnQxSkhBaTRTVnJqN1pzaXFtSGVrZEpUMm9fMnF0U05ieF9LRDZkdUh2M1FrbjNPenNvZXpqWTNiWmpDQ3cweDlkeEp5LVdR?oc=5",
+          "published": "Thu, 17 Dec 2026 11:00:36 GMT",
+          "source": "PEI Private Equity"
+        },
+        {
+          "title": "A look inside the new manufacturing facility in Bristol Township - PhillyBurbs",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMk9vTmRwZm92NU5PZllJZEt3UG0zSVBrZkpCVFR0c3lPTWJQZU9sY1RGNWN6REdWcWJROG93Zm1nY3lsbjB4VURUTW1lS0pwakxMbmgyZDB5WkxsV0RudHRVTFhRZFZ4OHNlREoyTEhHZFY3bGVqOThiNjI1aWt1aUQzMVhLLVhib3lrbnNZbDh0NzhORG9nRUpnVDRJamJSTkhZbU9jRWpnNmZnc0YtQUlJTDB4RnV6MEpZZTNsV3FJbDBpSFhhQkNnY2hkUEZ5eGJ0eFoyUWRXcHdtd1BaN1B3dlhsaUVlNS1kRGwxekZscnNoaWRWb0ZzSUlFM1ZyQ1NIc2hrcDg1RDZlRnBTX2FVSUd5UQ?oc=5",
+          "published": "Thu, 17 Dec 2026 10:20:00 GMT",
+          "source": "PhillyBurbs"
+        },
+        {
+          "title": "Lens Focusing Modules Market Grows on Machine Vision Demand Through 2035 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnZrUHFoQnR1d2d6cjRvYllvU05uOTYtS3diQnlOYXJMbF82cDN3NllEcXNLbWE0UmNHUEFUalgtekR4Ty0xRjVZTHktRWtxVUNUcUNwTmE2dTV4eXhmaVJ1X0lyX2Nydmo0T25BaHJ5bFE5cnJoSGxuY19TTWlncTRtWEl3Zk8xa0p0d1ZfbzV4VUZFbnJLdmtrbjE2dDhLeWhZRg?oc=5",
+          "published": "Thu, 17 Dec 2026 10:11:11 GMT",
+          "source": "IndexBox"
+        },
+        {
+          "title": "The Paradox of Chinese EVs and African Countries’ Automotive Industries - The China-Global South Project",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTY5V3hFbFpYd24yd29XN0xzZUpvOTJEOWV4dDYzOHB1bzAxRFg1Q0hybjF0Xzc5NEhqTXdEOVY5UXhXT1pWMFhBa3dwUEs1UkhOaU9kWTMyMEY4bHdEejFEZEZwNG5UUjhEUzFoV0htd0pfUTFFUXE1N2ViWXVVRUg4Yl8wWjJqbkk0cUF3a20wOVVmbXBMa3pB?oc=5",
+          "published": "Thu, 17 Dec 2026 09:40:16 GMT",
+          "source": "The China-Global South Project"
+        },
+        {
+          "title": "Comau joins European AI projects for manufacturing - Design World",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODhqckg3a1RYOV94LW1ZWlg3QUt2cm5GU1JuUHJaTGQwTHMwSWJ5ZmFBbnc5QzlfRmFEMGdWQXZXZngxY3pRM3VCbWlRYXo3ck1tbmt3czBRSEJHeFlPU3NqWXZScFB6YnlPZnVzTm10UlBRbkVvekZRcGRYc2hmVDRTclZFTy1jclpDclN3?oc=5",
+          "published": "Thu, 17 Dec 2026 09:02:55 GMT",
+          "source": "Design World"
+        },
+        {
+          "title": "Bowoo System, Hai Robotics help Korean brand process orders faster - The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXNOcTBncFBQXzdjS29BR1RVNDZQbjlGU0EzVHljb2pHRkVXUzBuM28zSWthNTJGTC00V2Y2LVI4ZV9mY0tLOGFpVzB5aVRpeVk4cDN5VmtRMVc2Vi1jXzhqMG03WDRJVjFvd2JLY2lvUjVaOENRQTkxNnIycEpFTm1jbXozUmhPQmttSkpqbVFIZGZjMGRzSFpyejgxUQ?oc=5",
+          "published": "Thu, 17 Dec 2026 08:42:23 GMT",
+          "source": "The Robot Report"
+        },
+        {
+          "title": "Volkswagen Introduces Chinese Software to Europe: A Milestone in Chinese Automotive Technology Reverse Output - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HU1l2RnFrWXgxX01FajhOM3pCbnliOUlKWWoxZXVZVTk0NHpOZEFjT2Uyb2xhTnhPdGFvNE1RX2ROby1aZjJOSTVtUVVrWUR4NHYw?oc=5",
+          "published": "Thu, 17 Dec 2026 08:33:10 GMT",
+          "source": "36Kr"
+        },
+        {
+          "title": "Physical AI set to reshape factory automation in 2027 - New Electronics",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQblZWRnRqQlYzU2NHRThPTlgxd3VQSHVaQWhJdVZFT3RzS094dTZfYTNoOTV1VnBXeXJBbVN4T3h4T3JmbktBQ0xTLWZyR3VSR2ZOUDBaWDVNU1lieGswbjg3NEU0ZlRhTTFSN2ZobEtvQjV2SDQ5WGdvcUp4OG01eFNnSEJ6WWY5Vk9vbVRMb21WQ09lM3F1bXlCTnRNVEtTT3d5dVZ3?oc=5",
+          "published": "Thu, 17 Dec 2026 07:43:23 GMT",
+          "source": "New Electronics"
+        },
+        {
+          "title": "Applied Manufacturing Technologies’ Maverick mobile cobot palletizer - Today's Medical Developments",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZVBoSGN0dHJwd3Z0VkVKcGg3bTY3WmVKR29HSG9feVhLUTlzSFVEWFF6RWFSMzVzLWQ2M19DMDh0OFpVTkpqdDRNSmlkc20zbE5YaTY3T19oWXUzSUNfQVViU18yUGNnX1h2VUpBQXZ4VVNIdXZINjh4bUlvR1JPUEVTenlKcDl2anhMUm4tQjE0bGl0N2tkSmY2SHlacFVRTjlJLTFJdUhnQ2x3NUJNd3RLR3NGTW1keHc?oc=5",
+          "published": "Thu, 17 Dec 2026 06:02:49 GMT",
+          "source": "Today's Medical Developments"
+        },
+        {
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027 - Automotive Manufacturing Solutions",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "published": "Thu, 17 Dec 2026 00:49:04 GMT",
+          "source": "Automotive Manufacturing Solutions"
+        },
+        {
+          "title": "Next-Generation Machine Vision Solutions for Semiconductor Applications - Vision Systems Design",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaUFfY3VGQUFXc0xOQjJORjM4R1Y1R0duOURSVmhFb2dlcWE0bzVtaEcwc24zUG1ESmx2RHFETXN1Zm8xNXJwbXVhallwNmpBNjZiaEh1Q3MtM1lSeWg0SXJrcWJLd09sZksxSTluR05JejlMSWo3dWJWaHAyc3A5U2F5eWMwc1E3N3BCWWd3LW5wY0ZEekNzUlVQYkVsMXpkY3dRVFljZWZHbkdTcjFEXy1XSEZQTjBWamsxVG5ib0k4T0lPRFNj?oc=5",
+          "published": "Wed, 16 Dec 2026 19:49:31 GMT",
+          "source": "Vision Systems Design"
+        },
+        {
+          "title": "Top 10: Cloud Manufacturing Platforms - Manufacturing Digital",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWmN6Sk5TNjBZSzh6bkV2V2xXZU9TX08wbEIzZEJaZVFPWEdHcUY2VXhPSzVpREJiVE1BUTQ4NGFHMW90dEYzOVRNZFNobmVtMlF5RERqNl9PcER0S0xwY2tiNUdkNDZfRWJRVE9Xc1A5eFhXT0liTThqb3FTOVJuWXMxd3hBTTNQOUh0bWZBZXhhTkRaTGVMZWdtUQ?oc=5",
+          "published": "Wed, 16 Dec 2026 16:54:48 GMT",
+          "source": "Manufacturing Digital"
+        },
+        {
+          "title": "Rockwell Automation Names 2026 Global Impact Award Winners - Advanced Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORjJrLWxVckdHa1JFUElrc1Z3eXl4Ty14Wk5leVJZTXM5NU0xUWFjT0haS1hYcEZrWHZrMXpPQlVjWXBVNEFlN0U0ckVSQkFJMDR5eFJEWXpYUi12SmYxa2s3dGQ2ckk1dTdTNmR5b3ZCWnZKbDlGcEhXc1BaTzlyblhwRm9WamNUeXdWSjdPMV9KTXFuU2JqUEZMWExkdEllNmE5WkFnbEVJUzVxT2pxbDM4UWgzYmRvZjRELVpkMkllX3ZLVm1VSHZWcnRWWGhZVTR1d1gxMmk4RWxweVBvV0dsVjAtQlMydUN1eg?oc=5",
+          "published": "Wed, 16 Dec 2026 14:21:51 GMT",
+          "source": "Advanced Manufacturing"
+        },
+        {
+          "title": "Using Wearable Tech and AI to Model Biologics Production - Genetic Engineering and Biotechnology News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnRFWktYWmNTQW9ldmNWbVpHbUg0Y0lPR0ZXbWNKaFV0a19yRDNhSkFWQmFaRnMwZVk2WlZCWWt4TEthMndLcktPU1diUHhJbG1FWm1iNE5fNWs4aktFdjZVQ05TMWY3T2tjR0JZMDVpQ1hRRFF1YnNUbnFOYnNodzNUTkhIQm5SQ29iY2xON1AxeWI0QmNvRGtHSElpaTA2NjhUdDlBSHc?oc=5",
+          "published": "Wed, 16 Dec 2026 12:00:53 GMT",
+          "source": "Genetic Engineering and Biotechnology News"
+        },
+        {
+          "title": "Robot Suppliers Await More Than Just Orders - Gasgoo",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXBnNWdSRms0aEtUV0NWbXUwZjZoSTY2OU9lc1NwdXdnUW93RjFadTFhLUxqR01KNzBjd3NxYXVwSnN3ejZ5RUpVdkZac0VHbEJFanNSOEFOMm9BZmtNUDBZZGRPNWNSRmdmYzdDd2lhNFFhM3NFR3JNMTNyN3J3N3BRTTJ2b21rWHoySGVSVTQ0b1JvWlJmd05DdlJvckVjQkZqRUw5UEE?oc=5",
+          "published": "Wed, 16 Dec 2026 11:33:36 GMT",
+          "source": "Gasgoo"
         }
       ],
       "automation_note": "Automatically refreshed from public headline metadata using multiple segment-specific searches, deduplication, date filtering and evidence thresholds. Review before external distribution.",
@@ -691,7 +1051,7 @@
         {
           "label": "Evidence set",
           "value": "20 articles",
-          "note": "9 searches · 17 publishers"
+          "note": "8 searches · 17 publishers"
         },
         {
           "label": "Headline signal mix",
@@ -800,10 +1160,28 @@
       ],
       "news": [
         {
+          "title": "Unilever is betting on Gen Z’s beauty habits and shedding its food business - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQV9PMFdEUDNvZm4yTF9qaEp5N1Vxd2d4MXNrQ1NrSUU2UmoxeHZDSVFFSjJBODhwMWpoV0FSM3pydDBMT1dlcWF4NHBRdFFuVlR3V2IxejFaQkd2RElkSEJVYW5iVm5qNEtiNmt6aEtOS0VaN2steS10SndDaGc0ZDMyZmFMRWt2VUdhaDNwS1FKUm85bFpKOXQwbXJ0N2MtOHpIQ1FxcElIaWtHdF9nUHFwVFFySW9fVDVqaTBSb2EzQThyYWJkeHpDd19sdw?oc=5",
+          "published": "Thu, 17 Dec 2026 19:32:00 GMT",
+          "source": "Fortune"
+        },
+        {
           "title": "EnWave expands BranchOut cheese snack agreement and secures REV trial with global snack giant - Proactive financial news",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOXVzbU5fTm9zWHVyTzVXWnB3VlhOdHJpSm9JdkREaERLQTFWaFJJbmZsMDZ2YjZZWHhkZlVLZ2VpNnVOY2NZTEEzZkxoRjlGcWdqcGwwNEtpYlFpYWFhMm50dU91Mnp1MWpPTVdLSW9HcVNlaThZVmZxQWVyLUplM1VBd000ZnpwVkMxcUZXbWx5S1hNYjlabXJrTVBvbDhjQUhEdmJqWm9hRm5taHhub1BYWDQ0ODBoYUFrQjVWVkxKbWhkUnNuS25Nb2tCbU1rbG9iNldXTzZrNGF1LThJUDJjYWNRZlNqUjU1eQ?oc=5",
           "published": "Thu, 17 Dec 2026 17:50:23 GMT",
           "source": "Proactive financial news"
+        },
+        {
+          "title": "Bio-based net packaging offers alternative for fresh produce - FreshPlaza",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTmtNOGRxaW44eU9KVVNySDJaUXFVYkxybHplZjVYSTRXYzNwc3FiUlNldk5jdGJLVkxNNnZ0LVdKdlVVVXNZa0RMWURkZC1sVFkwVXUtUkZyZDFUTk5FeTBiYlY2b0FZUFkxdk8zQ3VUbTg2SmV6UFZqUHRVNVkxVmZDWFlKVWVINVR2SlNoOU41QkJWeUhrZS1kQmEwZFRmV1BLVkxlY0pJNW1FY3c4RGdiVjU2dHVrRVE?oc=5",
+          "published": "Thu, 17 Dec 2026 13:35:45 GMT",
+          "source": "FreshPlaza"
+        },
+        {
+          "title": "Crunchy Hydration, a Leading Sparkling Wellness Water on a Mission to Improve Mental and Physical Health, Announces the Appointment of Beverage and CPG Industry Leaders to Join Its Advisory Board - StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPRUFFZG11bE8zQkpXRGZ1X01sQmVWbG9qWi1SVFQ3OUFSQjFYcVI5djIxZ25wdHBMTHFsQ2c0aHR6d0EyNktFWTVGTmppQ1NLdXNFRUxoM3o3UjB5RTBOSE5GTU9tWEY2MG1PV1o4OHJCT1RHWExzdHE4SVVpUWZGV0ZycF9FT1c0ZFlFTFhRX2RxdnJBdXE1RERJUVZrcGkxcnFPMFpEdHh5Znh1OXN5SEtDTmZWLW5PV3h2QTdEMmFmclVGMkhPY2YyQTdCSG5SWUFKcVdjeTlFckk5MFFIVjBkaUFRR0dpOFM1OHNOTkNnLXVVRURlbEh4MG1VcDFKS2tUbXRVVUcxc3NNX2ZTMlhDZTlWcmItSGxza2FkS1lTZmJVWmtZMWRObVZLUm04ME5CUnN1SFdvVVZFMFlUNnVjWE1ycUZDeXNkMXBYbTBUZ09VMFdGTnY5S2ZPSmttTjVRY3R2WS1qZzFHc200?oc=5",
+          "published": "Thu, 17 Dec 2026 13:31:49 GMT",
+          "source": "StreetInsider"
         },
         {
           "title": "Nulo hires CPG veteran as CMO - Pet Food Processing",
@@ -828,34 +1206,106 @@
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVUVGNGpzamgxMzNHTm5TU3A2RHp0NW1iWFctbHFSb1paaUE2MTVGVHBXYUdXWUJCeXNwQTlaT080aXVmYUM1Ylptd20xaWtpOUpPb2I3eE81WndwQk9NWW13UUFGQ1h4NXMxTFF0a1QyM2xaZjIzSzhFc184VlBjRGZUclVGQzg4OTJEdTI3MFYzbW9aWnNIOTdUQXRxUkFvR0t6M0htak5KSE9ZNXBRS0tZLWtxd2hOc2RDNlduSVhLaTY3c2c?oc=5",
           "published": "Thu, 17 Dec 2026 01:51:14 GMT",
           "source": "IndexBox"
+        },
+        {
+          "title": "World Heated Calendar Rolls - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNTJoTG1FTWE3MEE3VWNkVFExNFhlcFlIZmg3bXRQRW50QkdtTWEtMXpRZ3FkNm1MMl9ZbzgwNnlGLUxMemhxaWo4djZSdXFWcF9LM1JoSjBOUHNGRnN0WUNaY3lVQUlnU0M0Um5nVkhzLXFkajNtdXpFekcyTG1JX0FMeDhKc0t6eEpBN3h1YlEwWkdRdkNCU3RNY0NJRW9WV0I4bWt4RGwta29saXZLMHpXdks3U18wZHNXR2xyd29VNXRZMVU0M2Z5akx2RjQ?oc=5",
+          "published": "Thu, 17 Dec 2026 01:41:16 GMT",
+          "source": "IndexBox"
+        },
+        {
+          "title": "AI is changing how CPG companies manage the cost of retail field operations - 150sec",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaEoxOVVKNWZ4c21iVmY4TzhXTXItYldpaTlOWDMxNnlGOHRQTHVhREJOZnVDS215WEIxVzVhRFRDMi04QUVabVNvVUk2R2hheExrQjM4RzF4UHNPeXBIN0ltZnlvZU1hSkFwZ2laVk00Zm9xazNSRThCQTlMSjY0Z1FOcDU2ZzltS0MxclFZbUNkc05nejdjaTlOMA?oc=5",
+          "published": "Wed, 16 Dec 2026 23:36:34 GMT",
+          "source": "150sec"
+        },
+        {
+          "title": "Consumer Packaged Goods Funding Beyond Equity: Why Some Brands Are Choosing Non-Dilutive Financing - WBOC TV",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOOXBYbWVWbE9Ga1luMWpEeUNOaWNUZkViTEczSS1pLTBHSzlWUTlsVFJXLXdlT0tCYkkyakM5UHE0aXJyUUsxYnEtWFNYUzFCamFodlA3UkM0T2NEUTlWczdvWHM2Rl85QVhFZl9WN1IyLURsRlZEdWtuQVY3SkwtVkxlT0E3aGdOaFY3aEs4MFdrckFkOVRoTHpqNlJjdGxiZ1lyc2hCR2tUM3ZxUmN2ZS1lMFBpTlc4Qml1ZG5na3Ixd2ktd1gxODRmT0ZDci1VZlJFX2tnNGdHd3lYaVlGVWdxUFJtQ1E0VjE0cEstLWt2ZG5lWENzc0ZGNnNGbUUwcWhZSVg3ZDFvRUhKeEFQWkQybm1jeU9RN01JLWxuVFNGTFZMNnc?oc=5",
+          "published": "Wed, 16 Dec 2026 02:44:00 GMT",
+          "source": "WBOC TV"
+        },
+        {
+          "title": "St. Louis private equity firm acquires Cleveland packaging equipment business - The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVGVfdHhUczdyQ1FPdXdzamJLUmdKTnBtTzY5NERRdmRVS3hyX1k3RXF1aElZTGpxUlk2aS1la3E4cHo1LS1IV1JjMDhJRUxiSTBTX1B5NVZ2M0c0bFJ4TWlUVmxORENfVFhpRGR6azFFcEdaS0lFUUJtbWZMaGllRlZHNHpCMW1uc1hwcldnTElSSW4ycmMySXRfMzRMWjBVSVVVSk5nYzl4WTg?oc=5",
+          "published": "Tue, 15 Dec 2026 22:19:00 GMT",
+          "source": "The Business Journals"
+        },
+        {
+          "title": "Robotics in Motion: Trends, Technologies, & Opportunities - Packaging World",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMTBTUjR3dk9uNU0tMU1KQk5Zd0JGWmJEOHlGcE9HYmRtR1IyN0tNcXZRLVRMbjN3WHN6YmR5VjZuYmdZV0U3bjZtM2M2T2gxWXVqLWVNTFE3WjhGWVBZRFdIUmhrRVBjQmVmTWRuVGhzenN1WFg0T1FmX0h3U2Fkbi16aEViUDNXNkRGQzdpazdOZWZrd01oamxBdFFWYm9pMkhjNU0tYTFBaHpwSnRvWFRDTFpXeFJzd3BCQnJZQ18tUTZCMGc?oc=5",
+          "published": "Tue, 15 Dec 2026 01:35:11 GMT",
+          "source": "Packaging World"
+        },
+        {
+          "title": "The most innovative sectors of the Italian economy, from robotics to digital entertainment - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY2FYbVoxSlBreWIzcFV2bHVTYnlRdVBsb0h0bkw4ekh1UWd5cEtGY2FJQzFmeEpTWkhXSG1obHpxVUdTd1NkRDNERmNsb3VHTkc2b3dURjJUWXRxZmpHWjYxdE40MjJNQk9JTjlfemwteUlySDNuMVRrX2RtS0paSTViVG11Zw?oc=5",
+          "published": "Mon, 14 Dec 2026 14:54:05 GMT",
+          "source": "The Jerusalem Post"
+        },
+        {
+          "title": "Sealpac targets PPWR compliance with flexible packaging machinery at Anuga FoodTec 2027 - Packaging Insights",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmU4Rks1N29RQ1lpRXp5MG41YjFJc2k0VlVibE9mb1J4NVRaQ3d3SlBKSXhsZGx0X19hR0FldVgyWEd0TUVZQTZsc1ZjYmk3LXBoaXJ5MHVoQjRzQ3g2Y0plX01XdFR4YU9MUG5JcVJEVm9wdWFCbzZlWDdfUmhDa0w0cE9SNXVEc3ZPcUt2aG9IY2s?oc=5",
+          "published": "Mon, 14 Dec 2026 09:48:22 GMT",
+          "source": "Packaging Insights"
+        },
+        {
+          "title": "Wyandot Snacks scales packaging and solves skills shortages with robotics-as-a-service - Design World",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONmQtaklsT3lNcUgxTFUzRk9uVmpjcXlpd29SemZWYjVjUW1GZkVrUnVRaXhHYWlPTUJFNjhDZDByb0NLNnpPbm9qSnhlaUFuWkRlZUVyYkgzMmk1bnFyWjJuQ1JsaDFPS1hYSE4wZ2gyRUVIQXRFaFRRNWtfdmxvNHVJc29LNUdiRURWbm9rUzdpMi0ySmgybUt1dXVTREhpZzQ2OW5IejBKU29neFVBU0tWR3ozYVpHNl9oWG5n?oc=5",
+          "published": "Sun, 13 Dec 2026 17:27:36 GMT",
+          "source": "Design World"
+        },
+        {
+          "title": "Automatic Lidding Machines Market To 2035: Food Safety and Automation Drive Growth - News and Statistics - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVjdyNjN2a0x1X3dhYTd2UGtxSzdsRUNPZU5YMTJ4Rk92bnJBNjF4M2FfSnduMXYwSHdxTldzNFZ2ZkwwMkVQUXkzOHZqSEZJSHpGd09kc0pPZnVhSWxyd1hhMlJic2hpNUxzTkJRUUI3YlFBeXNBSHRQcE1EUUQ5dDllckdjZk9YS0kzMktDa2pzVllGejFIVDY2b0FBU0RXUy01b0R4OTYtTk9KMGNyQnN2QW5CQ2hVWFNuMDNEcmZVWG1iXzU3OFNoN284Nmc?oc=5",
+          "published": "Sun, 13 Dec 2026 00:11:08 GMT",
+          "source": "IndexBox"
+        },
+        {
+          "title": "Bundled Peripheral Packaging Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkhSaFZQMmYtZWE4STBFaDdIcVBwdGx5SmdUaHdxdFN1UkpqTTI3UUpYSzVLaEN4ODUwSGNTUHpfOGl6c0NoZUhQT3pIaVY5MUlaVEVHbS04RnlVcE5nUmE4OEJKZkFPUkNURjYwSUo4VFMxZFR0RV9RTEZTU1N2dk9XM2ptemNRay1xZW5ydkJmcHhoZ0l5eUtyZVFrbFJlYU84ZlJqblpyMXFyZGFLdDZVX3dKVWU4WG11NmtB?oc=5",
+          "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+          "source": "IndexBox"
+        },
+        {
+          "title": "FANUC America Brings AI-Powered Robotics and Intelligent Packaging Automation to PACK EXPO International 2026 - Eastern Progress",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZlF0eko2d3NhOEdraExaVk1sM2NZZFV6eHBhMDBEeElmdy1HR0o5UjlFdlBRR2RxM0pxR3cyR3d4S2kxWm4xbVNiclJYNllQZVozOGhsT29KNEFEY1hmUURfZlVpRGdJTlo5RUZiWDRPR1ZJRHVoV3ZhRFB4OEVZWjRsS0Q3ZmxKUEl2eTFVTVNRTWlvOWxWWWlmOURPc1ZtbHFWYUxOSWhHQ3NGek0wNTVzcjF2SHBhZE51Ym1BQldmMzZJOHQ1RE1hekQ1al9EUEhMZWh1R3piNWJ1UGtoWERtNXRHOTNUc2JoZFFXU2lUUW1fWERkcUY0SURldGJzOTFMRkxNX1pVYkFGSEwwR044MXN1b0xqUXN3?oc=5",
+          "published": "Fri, 11 Dec 2026 07:49:41 GMT",
+          "source": "Eastern Progress"
+        },
+        {
+          "title": "Five Reputable Pouch Packing Machine Manufacturers in China 2026: Advancing Packaging Automation - EIN Presswire",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUjc2RFpVNXJFSkxtTWVXaVBwaFRFRTdmRUR0UTFMS3dUcWxScU9ISkZBMVNLdk1VdDV0YlRNanR3cV81eWZBWmEwTzlGMFU0QzVaaENtbldjMGZDS1kwQlk4QWd1S3dyZk1pd0xvaHd0bVJrSmRpYkZXYkp2emlNM0Q4UjAtbmpIRHF2NWNVZVo1eFBMWkN1UmRSdHI5b2hmbUplRm5OS0VqajdqWVFQLThyMjRMamQ1bkI0c3lGS3NXV2RIT2lUWTFFejdQNFZ3MGNMNk5Va2lUZw?oc=5",
+          "published": "Fri, 11 Dec 2026 07:33:00 GMT",
+          "source": "EIN Presswire"
         }
       ],
       "automation_note": "Automatically refreshed from public headline metadata using multiple segment-specific searches, deduplication, date filtering and evidence thresholds. Review before external distribution.",
       "executive_takeaway": "Lead with flexible, operator-friendly packaging systems rather than maximum machine speed alone. Differentiate through rapid changeover, modular architecture, end-of-line integration and proactive lifecycle support.",
       "evidence_stats": {
         "selected": 20,
-        "searches": 9,
+        "searches": 8,
         "publishers": 17,
-        "raw_results": 90,
-        "unique_results": 83,
+        "raw_results": 80,
+        "unique_results": 76,
         "confidence": "Normal"
       }
     },
     "converting-printing-web": {
       "name": "Converting, Printing & Web",
-      "score": 70,
+      "score": 69,
       "label": "Constructive",
       "accent": "#008c95",
       "metrics": [
         {
           "label": "Composite sentiment",
-          "value": "70",
+          "value": "69",
           "note": "Constructive"
         },
         {
           "label": "Evidence set",
           "value": "20 articles",
-          "note": "9 searches · 16 publishers"
+          "note": "9 searches · 15 publishers"
         },
         {
           "label": "Headline signal mix",
@@ -864,7 +1314,7 @@
         },
         {
           "label": "Technology signal",
-          "value": "72",
+          "value": "67",
           "note": "Rules-based evidence score"
         },
         {
@@ -873,9 +1323,9 @@
           "note": "December 2026"
         }
       ],
-      "summary": "Converting and print demand is shaped by packaging volumes, commercial print, substrate costs, run-length compression and specialty roll-to-roll applications. The current evidence set is constructive at 70, with growth signals outweighing constraints and a disciplined capital posture. Precision control and inspection remain defensible because waste and setup directly affect margin.",
+      "summary": "Converting and print demand is shaped by packaging volumes, commercial print, substrate costs, run-length compression and specialty roll-to-roll applications. The current evidence set is constructive at 69, with growth signals outweighing constraints and a disciplined capital posture. Precision control and inspection remain defensible because waste and setup directly affect margin.",
       "brief": [
-        "Converting, printing and web-processing markets face shorter runs, customization, substrate variability and pressure to reduce startup waste. Packaging and specialty applications are generally more resilient than traditional commercial print. The current evidence set is constructive at 70, with growth signals outweighing constraints and a disciplined capital posture.",
+        "Converting, printing and web-processing markets face shorter runs, customization, substrate variability and pressure to reduce startup waste. Packaging and specialty applications are generally more resilient than traditional commercial print. The current evidence set is constructive at 69, with growth signals outweighing constraints and a disciplined capital posture.",
         "Tension, registration, coating, winding and inspection performance have direct economic value because small process variations can create costly material loss.",
         "Digital workflow integration and flexible controls help converters manage job complexity, preserve know-how and adapt to emerging roll-to-roll applications."
       ],
@@ -886,7 +1336,7 @@
         },
         {
           "name": "Technology adoption",
-          "score": 72
+          "score": 67
         },
         {
           "name": "Capital confidence",
@@ -906,8 +1356,8 @@
         }
       ],
       "leaders": [
-        "Workflow and recipe integration",
         "Inline inspection and waste reduction",
+        "Workflow and recipe integration",
         "New substrates and coatings",
         "Precision web control"
       ],
@@ -925,7 +1375,7 @@
           "text": "Weak print volumes or high substrate costs slow capacity spending, while waste reduction and precision upgrades remain defensible."
         }
       ],
-      "economics": "Global CPW economics vary by application. Packaging, labels and specialty coatings remain more resilient than commercial print, while advertising and publishing are sensitive to economic growth. Resin, film, foil, paper, ink and energy prices directly affect margins because substrate waste is costly. Shorter runs increase setup frequency and favor automation. Currency and trade conditions shape machinery exports, while sustainability rules accelerate mono-material structures and new coatings. Battery electrodes and flexible electronics create high-value roll-to-roll opportunities. OEMs should quantify yield, startup waste, registration and changeover performance. Current evidence includes 1 positive-growth references and 0 constraint references across 20 selected articles from 16 publishers; capital confidence calculates to 52.",
+      "economics": "Global CPW economics vary by application. Packaging, labels and specialty coatings remain more resilient than commercial print, while advertising and publishing are sensitive to economic growth. Resin, film, foil, paper, ink and energy prices directly affect margins because substrate waste is costly. Shorter runs increase setup frequency and favor automation. Currency and trade conditions shape machinery exports, while sustainability rules accelerate mono-material structures and new coatings. Battery electrodes and flexible electronics create high-value roll-to-roll opportunities. OEMs should quantify yield, startup waste, registration and changeover performance. Current evidence includes 1 positive-growth references and 0 constraint references across 20 selected articles from 15 publishers; capital confidence calculates to 52.",
       "opportunities": [
         {
           "title": "Precision web control",
@@ -964,6 +1414,12 @@
       ],
       "news": [
         {
+          "title": "Personal Home Care Is ‘Next Frontier’ Of Value-Based Care - Home Health Care News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRk1HYjYxMVY2ekgzVERDWjNadGR5ZlZ6TlMxbHZNQmR6QmdmbTl1RVk3Tno0S0ttMXlyanFfanFzNVJ3eWZSclB0a1BWSmoyQ0pVV0VreGF1WDhMZUw3LVBuNFhGSjRaZDJteEtXenBUVmR2VkRkdDVRZ2NYN0ZzNUNGdUhhNlZTaGRNZjlmbG5BMGl6NXg2UDQ0Yw?oc=5",
+          "published": "Thu, 17 Dec 2026 21:50:01 GMT",
+          "source": "Home Health Care News"
+        },
+        {
           "title": "ENCLONY Highlights Double-Sided Laser Printing and Automated Tablet Inspection Technology - The Manila Times",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM2dOZjJxNEV3TDMzTnd1RUNXR25kNVZYNjFrZ0Q1YTZvbWFGb1IyQ1NxYUFMWGFQZ01pZTh1OVRrTHItWXNmSkJibll5N2ZiMy1heDVaVU1DZGxTWm1XblU0eEktWW1LX25hSGlicnhZQ2o3Q1BpMlZPNHc4Q1UyWXp3cDBqZFVLT2o3S3VtSXlBdXJTaElWcXduRWRtZ2g2Y0F2SERQNHNpcVNhb0VkQ1JTOE4xWGdPeXF0MzB4ZFRIVnZ6TWVHa2ZMdktjbVc1VXNRbE5ZcTFibGhmUVNxSHN6bS1DdnI2MTdicWdjckNXUdIB9wFBVV95cUxPenJHSlZ6RzlhdWdCTWlxQnJHcHFVMTdUWkhEcFlSYnZzUUdqbmQzVGQzNE1mWFZ4YjZReUdycm5aeTRINUM3OTlibVZqckVNb1FrZjhkSnIzUW9DMmdSampRZVdIWS0tMkpJNUN4TEN6QXJoSklqN1M5UU84VUlVekV1ZGVlRnZkaGRUNGVOV082ajlISDNqcHhScUZMNjh6emhqMTB4RDJGdjlYaGdIT3RGTzhkM3l0SlF0T3pUZXl6M05fRkE1MVNMcThCdHUzTjJlZWYxQ2pDb3BWZVg4VC00b0lERzB3bUFQb29WMXFSQXNKZGxN?oc=5",
           "published": "Thu, 17 Dec 2026 13:11:59 GMT",
@@ -976,13 +1432,7 @@
           "source": "IndexBox"
         },
         {
-          "title": "World Label Printers - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWi1zb1JUaGJOcy1LbzAwSU52NjRTWUhRWHFtbEJrTDhkT2g1NnpocE9ubHRWcFZZaHFMRjBzTmxjNklQdlhEVE1GVG5maHU2QVFjRzVaVlIzdjcyT3MycFNxMU02cjRpZXo5c2dyMUZ3X2VmV19WVEYzbkZpRFItVDRmM0NDVko1VFNpYTRjcmRQV3RVRHIyMW96Y29nWGxGNUI1RlA0a2tnQTNHYmFiWDB3WTF2RVY0MlNJNw?oc=5",
-          "published": "Thu, 17 Dec 2026 06:26:15 GMT",
-          "source": "IndexBox"
-        },
-        {
-          "title": "New infrared tech aims to cut battery electrode drying time by 50%, energy use by 20% - Interesting Engineering",
+          "title": "Infrared technology targets 50% faster battery electrode drying - Interesting Engineering",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYkRqTl9JWEEwQVVlejFiNkNLNzhEY2lxdjVadVZwa3l3c2duQzE0S09GQm8wa21wQ0UySWZyMzIzaDRzS19UOTJpUm1EdE5VTVAxUXBTOGQ1ai1pU29mUDRuXzN6TzZNMVRqYk5vY1lpakRXQmVhbFBhQmNwSkdOeg?oc=5",
           "published": "Thu, 17 Dec 2026 03:23:00 GMT",
           "source": "Interesting Engineering"
@@ -992,6 +1442,96 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1M3RHpzdkl6Q1dsZkJ1SW55aHlpcVZOWlk5UHZDSXFfYmVtTkE0MU9vaTM0SFpCQ1ZTOWZMODRrQW9jMDdCbzlGRDVuNm1MRW5fMUZKXzJtbUgwTnpveDRFcDhZMVloUm13R1prYTl2YXc3YllOVU1qNkRiYWF3ZTQ5QmFHeEdDbFczeE1YeW14ZlNRbnZiRGl3?oc=5",
           "published": "Wed, 16 Dec 2026 16:58:37 GMT",
           "source": "Label and Narrow Web"
+        },
+        {
+          "title": "Automated 3D Printing Market Worth $17.38 Billion by 2035 - Exclusive Report by MarketsandMarketsTM - 富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjJCcGtzcnlWbndjWXZsOFNMeTFjSTVqMGFLb1BNbEhURjNta2Z4bGN1eUJWMzhxbU1UQzdEUFR4TTJZRldKQjJNMUkxVkhZN1dXV0Y0Rmt0Y1U0X1RfcFZBN2kzSUd3UFFKWDdqeTZqTWNVcGZGTURUVzJZR2hjX09Iai1rbmRwRFRpQmtIN3Z4cEhqLWtaNG9EVEhNanRk?oc=5",
+          "published": "Wed, 16 Dec 2026 15:15:00 GMT",
+          "source": "富途牛牛"
+        },
+        {
+          "title": "Flexographic Printing Machine Market Size, Forecasts Report 2026-2035 - Global Market Insights",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDRhMWZQWGlJeFJYdkJ2TUhOVE0xMl90OUJDSmt1SnhDRnBXVWEwY3FTLWlwYUhSMWVPTzJ1ek9fUzQ2Y2h3RVBJZ2JiRmd5cWxWTm1xdk9MTW9MRzB5LTBtQUd0blo3eHl3YmxaSnBMZkg5ZnNiMUJzX2xHOTBUa1FKN2M3eGdU?oc=5",
+          "published": "Wed, 16 Dec 2026 10:36:54 GMT",
+          "source": "Global Market Insights"
+        },
+        {
+          "title": "EPS launches digital printing system for high-quality fiber-based pack decoration - Packaging Insights",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUxNbU5weGszU3EyTmFnVldncU8xTlJ5TGx4dUgzT3dRdmMwUGpTVURmUGNROV9PUDhVQUU3NkZfWU5kdE52OG00RFlycjJQdnhlbU5zTGVGdXRCMURDbWoybEUwbk41bXFxZHptX1BESXhvNHIxNWpGTm9xLUF2dk1HUG03Vmc?oc=5",
+          "published": "Wed, 16 Dec 2026 10:18:44 GMT",
+          "source": "Packaging Insights"
+        },
+        {
+          "title": "Optical Character Recognition Systems Market Grows as Factory Automation Drives Inline Inspection Through 2035 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSUhwOFoyY1VBdXRkczZ0QjVtcF9QRFpaWjlyNlZDSEhlYlc3bEhzWjdodXE0dmNwMENnZzhBTnNERW44azdHSjBiYThVYjBXdzFJUEFGS1hGS3U4YThKMVlQRzR0d1k4SWZIeG1PVDlVQ2JHUmhVU3pZN21Sb0QxdEg0blM4elh5Q3VzUGE0ZTZoUXBiTWRFelZUZTM5SWhzbjlMR3lTMnctRGVNUmlPaDdka0llcWhhZ09ockJWY0FjVm92QzNUbnVRMldHaFJlUFQzZGRHTQ?oc=5",
+          "published": "Wed, 16 Dec 2026 03:36:14 GMT",
+          "source": "IndexBox"
+        },
+        {
+          "title": "Advanced Poly-Packaging Showcases Automated Packaging Solutions - Akron Beacon Journal",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXk1VHYzeXpWbkJNbDZ4ZjNLQXBkeHNHZmFYQUJlYkZWMzcwNmtYaW93cE8wMFFCOGFOVHZPVmx2cEw4R3BZeHdjT01nWmhKZWlQUW56WmN1ZkI2dFcwcG9jNHIxRGFCQkhSODF5b2hmdnF4cnh3Zldad1FNcW9GdDJuZkxQT3p2WDZ3MW5EN3dMTFI5ZFVDb1FLYzBkd2Q0YWcxZDdFcHVMdW9fZDBJdk9xbjhUc1B5MzFIUkhR?oc=5",
+          "published": "Tue, 15 Dec 2026 18:41:51 GMT",
+          "source": "Akron Beacon Journal"
+        },
+        {
+          "title": "Distribution Transformer Manufacturing Plant Setup in India - IMARC Group",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkphV3JFbFdPNFJEdU9FRmdMVC1ucUlaTjRYa093N2hBblZ1ZHkwRWV4MGxFNWdBOVlrTEw0dmRGYUkyVzBpUEZ3TmNQdk1RMjdER3M3Nk5rXzB2djI0cGNjS2N1LW1DWlNsR3dIbFp6SENfemw3TzBRU1FBdWMwQ0F1VUZGNC1xbUtwZHlrT3EwQXdFYUJXLU1TcjM?oc=5",
+          "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "source": "IMARC Group"
+        },
+        {
+          "title": "Lamey Sanchez on Making Print Growth Tools Stick - Printing Impressions",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkVHR1Y4bG1RLXdDT2hfMUFHMTV2VUxzaGVITGlTWWpqTWFOVng4dHoySko1Z2RhN1VTU1RMVHVtcTdDTW55Y1IwcTlpT05tVmdfVURuRzZTOURyU1hsWlNKTG96YTFER0RHaW00MENYTXhCbzk1MVhnSmxtWUJKc0l1d2VtVU1reE9yNjNmSXdkRGdfaUE?oc=5",
+          "published": "Mon, 14 Dec 2026 20:14:54 GMT",
+          "source": "Printing Impressions"
+        },
+        {
+          "title": "FLAG to explore AI and automation with CERM - Label and Narrow Web",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0hwaE9UVFZZY29BQlpiRnJRbW93ZW5sREJsQmZiUWhWYzlrX0RRb0J3WXAyQUJDcHBnYnNZSzBBcFloT3NXT3VFLTJjR051QkQ4QjZOdEpldlUtM0pmVjNIZE9wclB0akxpdlVORjl2V0FkUVNYYnNnc3dOMTZHdlBiT29uY1B2MG8wRnhOVlgxNFUyVUt3?oc=5",
+          "published": "Mon, 14 Dec 2026 17:52:09 GMT",
+          "source": "Label and Narrow Web"
+        },
+        {
+          "title": "3D Printing in Packaging: Rethinking Engineering, Tooling, and Production - Design World",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUkNXUG5yVnNfZUZLMjZXUDFyOE0zSmNCMHBXREIzdWRhXzFzLWFnT1FpVXdfdFAxMmpwSk1Nek42VWN4NWpUQ0xOd19BMTRrUzBIamsxdGQwSVZlT1pQcHhnN0tQX19yVVdJSFpuQ1NhTFVGSTVSbllva2hIRE5STC1COXpuNW1ZZUJXVTVoeVdxakFiNmpFS2ptam5UaG1kWElDcWFZUEs?oc=5",
+          "published": "Mon, 14 Dec 2026 10:31:43 GMT",
+          "source": "Design World"
+        },
+        {
+          "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying - Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2lPVUpCRGFBZkdJUlZsY1IwODBnZFM5WHYtalE5MTcwc0FodlJDeVBDbzRLVlBTSjFzZGh4NmxTa1lRaEJ2cUp0TElRRzcwY1hrMGc0VzRXX1NzNEVqTUtDMlVkRlJlcjRfRVpMS3RWUXNmNlNmWVU2WnJZOEdOWlhBdjhJWHpENmpnRHAzM2xvZUhpdFQzbnJkVFdMc1hYZ0FCaGtacW96dHZHRGRobEFqQVdkS0VBN0NUTjBMdldfNmM?oc=5",
+          "published": "Sun, 13 Dec 2026 16:30:00 GMT",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Paper Core Cutting Machine Market in Italy: Size, Trends and Forecast to 2035 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3FLek42ZmRIMFVkR3J3bWdCdXItQjNhazB4Zm9CazZJZ3gycE1TYmIxSUwxaWdEVHZ3ZFVaeVRrRmY3dTN5Z0FCZlNzUV9XM1ZSVDBoeHhQcG1qcXRNdWxfazhmMHZiWXJ5Y25xN2x0dDlFTVZBQzNxcGFqVWVnX1hCMk4yOURuVERjbTNuT09QVVJCLVAxUW1QNVlXcmtjd01NWEVfNFpSSlNuVjNLaVRKdw?oc=5",
+          "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+          "source": "IndexBox"
+        },
+        {
+          "title": "Paper Core Cutting Machine Market in Brazil: Size, Trends and Forecast to 2035 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1M3MFljbWRhQmJ4dm5EVE54SndwTEdlWTBXRkVaYjdKWkdpZU42Nzlsb1d6Smdya1ZMR2s1MWl3c3Z5Y2k2N0s4cjdPemh0NUJyMnQwY1g1bmJ6RmJLMFNLcGlUMXBpc0lzYVo5OGM1VXcxYzFkN0oycW9PMmlRYnVzZzVaOS10QlEwYmhCVVBNT0NIbDNBRENGMXM4bVJSN0lEWXlFbWZHSnZRYk1DVHRqZ08?oc=5",
+          "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+          "source": "IndexBox"
+        },
+        {
+          "title": "The state of personal care homes in Manitoba: aging population and infrastructure - Winnipeg - Global News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeEtab3VEanEzOXZsaWh3aTRZZmt6dUtGUl82NFhzRHpJdGUxQW5XYkVVSjdmYUpuTTQ3RWN5dGd1VW10aEdGLWlEcWZSWFFNZmo3c2VTYlh3UkphZ1N2SmJ6d0VlTDZmT1BwQkZWRHRXV1RMS3g4Vzd4OVcwanVSWEd5MnJ6SmlVazFiME9qR0I4SXMtOE44RmgySTBnOU9rMzdQSHpSYlZyTGhCMFhkNEwyX3hXeHdy?oc=5",
+          "published": "Sat, 12 Dec 2026 00:48:54 GMT",
+          "source": "Global News"
+        },
+        {
+          "title": "What Senior Living’s Home Care Expansion Means For Personal Care Agencies - Home Health Care News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkxMMXNWcGprcW44bTZSaHF1NUZlYktsY3AxQXFmLUhzX2o1S0N3RHBodEh5NzFCZ1dROTRrRkx5V01TVGRXdmpqTzgzUDJKRGY0UU92WjA1VW9yUlNBTFBzUm9hNmFpazlFUkNDS2lFczJ2aGtpRGVrUTJKcE5zdmdlUXhMaWVRUkFmNV8yRkZHN1hCLUZBT0RXRUh6WHAtTVpSVkRjcGRLTUxjQXBYQWdn?oc=5",
+          "published": "Thu, 10 Dec 2026 21:43:29 GMT",
+          "source": "Home Health Care News"
+        },
+        {
+          "title": "GM Digital Twin Cuts LMR Cathode Wrinkling on Battery Roll Press - The EV Report",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nak00WWlPSzJXeEdlV0p0QnR3dVRlQ2RuN09feFpRQ3VSSnBzX1F0Yy1KNkNIXzZ2cXFienczOXZuNm5sMUtCUWJvR0VuemJPS1VyUmh3czEtV0Y5cWhJLXNaUVRKZmRKcnlZLXd5VQ?oc=5",
+          "published": "Thu, 10 Dec 2026 21:21:31 GMT",
+          "source": "The EV Report"
         }
       ],
       "automation_note": "Automatically refreshed from public headline metadata using multiple segment-specific searches, deduplication, date filtering and evidence thresholds. Review before external distribution.",
@@ -999,7 +1539,7 @@
       "evidence_stats": {
         "selected": 20,
         "searches": 9,
-        "publishers": 16,
+        "publishers": 15,
         "raw_results": 90,
         "unique_results": 89,
         "confidence": "Normal"
